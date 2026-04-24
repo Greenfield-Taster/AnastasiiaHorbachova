@@ -1,7 +1,8 @@
 import { projects } from '@/app/data/projects';
 
 export async function generateMetadata({ params }) {
-    const project = projects.find((p) => p.id === params.id);
+    const { id } = await params;
+    const project = projects.find((p) => p.id === id);
     if (!project) {
         return { title: 'Project Not Found' };
     }

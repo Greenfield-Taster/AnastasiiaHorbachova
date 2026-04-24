@@ -6,12 +6,12 @@ test.describe('Homepage', () => {
   });
 
   test('should display the homepage with correct title', async ({ page }) => {
-    await expect(page).toHaveTitle(/Pavlo Bondarenko/);
+    await expect(page).toHaveTitle(/Anastasiia Horbachova/);
   });
 
   test('should show the hero section with name', async ({ page }) => {
     const heroText = await page.locator('h1').first();
-    await expect(heroText).toContainText('Pavlo Bondarenko');
+    await expect(heroText).toContainText('Anastasiia Horbachova');
   });
 
   test('should have working navigation links', async ({ page }) => {
@@ -39,9 +39,9 @@ test.describe('Homepage', () => {
     await expect(marquee).toBeVisible();
     
     // Check for some skills
-    await expect(marquee).toContainText('JavaScript');
-    await expect(marquee).toContainText('React');
-    await expect(marquee).toContainText('Python');
+    await expect(marquee).toContainText('TYPESCRIPT');
+    await expect(marquee).toContainText('REACT 19');
+    await expect(marquee).toContainText('NODE.JS');
   });
 
   test('should have LinkedIn button that opens in new tab', async ({ page, context }) => {

@@ -1,7 +1,13 @@
 import { Resend } from 'resend';
 import DOMPurify from 'isomorphic-dompurify';
 
-const resend = new Resend(process.env.RESEND_API_KEY);
+// Lazy-init: don't construct Resend at module load (breaks build when env var missing).
+function getResendClient() {
+    if (!process.env.RESEND_API_KEY) {
+        throw new Error('RESEND_API_KEY not configured');
+    }
+    return new Resend(process.env.RESEND_API_KEY);
+}
 
 // Rate limiting: Track IP addresses and timestamps
 const rateLimit = new Map();
@@ -197,6 +203,7 @@ export async function POST(request) {
         };
 
         // Send notification email to you
+        const resend = getResendClient();
         const result = await resend.emails.send(emailData);
 
         // Send auto-reply confirmation to the sender

@@ -12,13 +12,13 @@ export default function ProjectJsonLd({
     '@type': 'SoftwareApplication',
     name: title,
     description: description,
-    url: `https://pavlobondarenko.net${url || ''}`,
-    image: image ? `https://pavlobondarenko.net${image}` : undefined,
+    url: `https://anastasiiahorbachova.com${url || ''}`,
+    image: image ? `https://anastasiiahorbachova.com${image}` : undefined,
     applicationCategory: 'WebApplication',
     operatingSystem: 'Any',
     author: {
       '@type': 'Person',
-      name: 'Pavlo Bondarenko',
+      name: 'Anastasiia Horbachova',
     },
     offers: {
       '@type': 'Offer',

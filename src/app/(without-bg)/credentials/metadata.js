@@ -1,21 +1,19 @@
 export const metadata = {
-  title: "Pavlo Bondarenko's Credentials - Education, Certifications & Skills",
-  description: "View Pavlo Bondarenko's professional credentials, educational background, certifications, and technical skills. Learn about my qualifications and expertise in development.",
-  keywords: ["Pavlo Bondarenko credentials", "developer qualifications", "tech skills", "programming certifications", "developer education"],
-  robots: {
-    index: false,
-    follow: false,
-    nocache: true,
-    noarchive: true,
-    nosnippet: true,
-    noimageindex: true,
-  },
-  openGraph: {
-    title: "Pavlo Bondarenko's Credentials - Education, Certifications & Skills",
-    description: "View Pavlo Bondarenko's professional credentials, educational background, certifications, and technical skills. Learn about my qualifications and expertise in development.",
-  },
-  twitter: {
-    title: "Pavlo Bondarenko's Credentials - Education, Certifications & Skills",
-    description: "View Pavlo Bondarenko's professional credentials, educational background, certifications, and technical skills. Learn about my qualifications and expertise in development.",
-  }
-}; 
+    title: 'Credentials',
+    description: "Anastasiia Horbachova's credentials: B.Sc. Software Engineering @ National University «Zaporizhzhia Polytechnic», English B2 Duolingo, skills across React, TypeScript, Node.js, PostgreSQL, MedusaJS, Docker.",
+    keywords: [
+        'Anastasiia Horbachova credentials',
+        'Software Engineering degree',
+        'Zaporizhzhia Polytechnic',
+        'English B2 Duolingo',
+        'React TypeScript skills',
+    ],
+    openGraph: {
+        title: 'Credentials — Anastasiia Horbachova',
+        description: 'Education, certifications, and skills breakdown.',
+    },
+    twitter: {
+        title: 'Credentials — Anastasiia Horbachova',
+        description: 'Education, certifications, and skills breakdown.',
+    },
+};

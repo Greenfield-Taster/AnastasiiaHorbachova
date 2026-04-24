@@ -1,5 +1,5 @@
 'use client';
-import { useEffect } from 'react';
+import { useEffect, useState, use } from 'react';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import AOS from 'aos';
@@ -8,15 +8,17 @@ import '../../../globals.css';
 import { projects, type ProjectData } from '@/app/data/projects';
 
 interface WorkDetailsPageProps {
-    params: { id: string };
+    params: Promise<{ id: string }>;
 }
 
 const WorkDetailsPage: React.FC<WorkDetailsPageProps> = ({ params }) => {
+    const { id } = use(params);
+
     useEffect(() => {
         AOS.init({ duration: 1500, once: true });
     }, []);
 
-    const project: ProjectData | undefined = projects.find((p) => p.id === params.id);
+    const project: ProjectData | undefined = projects.find((p) => p.id === id);
     if (!project) {
         notFound();
     }

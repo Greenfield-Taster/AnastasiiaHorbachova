@@ -1,50 +1,37 @@
 export const metadata = {
-  title: "Projects Portfolio",
-  description: "Portfolio of 76+ innovative projects including PrescribeRX (prescription management), COUGAR AI Bot (university assistant), NurseAI (emergency response), AMBER ALERT + TESLA (child safety), SizeMe (virtual fitting), AstrosDebugger (data science), $SeeTheFuture (AI stock predictor), RestoreIO (surgery recovery), and MemoryPalace (senior care). Expertise in AI, fintech, healthcare, OpenCV, PyTorch, React Native, and cloud solutions.",
-  keywords: [
-    "Pavlo Bondarenko projects",
-    "Product Manager portfolio",
-    "AI projects",
-    "Healthcare technology",
-    "Fintech applications",
-    "PrescribeRX",
-    "COUGAR AI Bot",
-    "NurseAI",
-    "AMBER ALERT TESLA",
-    "SizeMe eCommerce",
-    "AstrosDebugger",
-    "SeeTheFuture AI",
-    "RestoreIO",
-    "MemoryPalace",
-    "React Native apps",
-    "OpenCV projects",
-    "PyTorch ML",
-    "RAG applications",
-    "Azure Cloud",
-    "AWS projects",
-    "Mobile app development"
-  ],
-  openGraph: {
-    type: "website",
-    url: "https://pavlobondarenko.net/projects",
-    title: "76+ Innovative Projects - AI, Healthcare, Fintech & More",
-    description: "Explore my portfolio of innovative projects: PrescribeRX, AI chatbots, emergency response systems, fintech apps, and healthcare solutions. Built with React Native, OpenCV, PyTorch, and cloud technologies.",
-    images: [
-      {
-        url: "https://pavlobondarenko.net/images/projects/update5172025/v1/prescriberx.png",
-        width: 1200,
-        height: 630,
-        alt: "Pavlo Bondarenko Projects Portfolio - 76+ Innovative Solutions",
-      },
+    title: 'Projects',
+    description: 'Portfolio of Anastasiia Horbachova — full-stack projects including Just Sleep (MedusaJS e-commerce), Cryptobit (crypto exchange), BioSafe (medical consulting), BC Fischer (construction), TD Capital Market, and BusTour.',
+    keywords: [
+        'Anastasiia Horbachova projects',
+        'Full Stack portfolio',
+        'React projects',
+        'MedusaJS e-commerce',
+        'Cryptobit',
+        'BioSafe',
+        'BC Fischer',
+        'Just Sleep',
     ],
-  },
-  twitter: {
-    card: "summary_large_image",
-    title: "76+ Innovative Projects | AI, Healthcare & Fintech",
-    description: "Portfolio featuring PrescribeRX, AI chatbots, emergency systems, fintech apps & more. Built with React Native, OpenCV, PyTorch, Azure & AWS.",
-    images: ["https://pavlobondarenko.net/images/projects/update5172025/v1/prescriberx.png"],
-  },
-  alternates: {
-    canonical: "https://pavlobondarenko.net/projects",
-  },
-}; 
+    openGraph: {
+        type: 'website',
+        url: 'https://anastasiiahorbachova.com/projects',
+        title: 'Projects — Anastasiia Horbachova',
+        description: '6 full-stack projects: e-commerce, fintech, corporate sites, and travel booking.',
+        images: [
+            {
+                url: 'https://anastasiiahorbachova.com/images/LOGO/anastasiia.png',
+                width: 1200,
+                height: 630,
+                alt: 'Anastasiia Horbachova Projects Portfolio',
+            },
+        ],
+    },
+    twitter: {
+        card: 'summary_large_image',
+        title: 'Projects — Anastasiia Horbachova',
+        description: '6 full-stack projects across e-commerce, fintech, and corporate sectors.',
+        images: ['https://anastasiiahorbachova.com/images/LOGO/anastasiia.png'],
+    },
+    alternates: {
+        canonical: 'https://anastasiiahorbachova.com/projects',
+    },
+};

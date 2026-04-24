@@ -1,13 +1,11 @@
 'use client';
-import '../components/Background/bg_style.css'
-import '../globals.css'
+import '../components/Background/bg_style.css';
+import '../globals.css';
 import Image from 'next/image';
 import Link from 'next/link';
-import MagicEffect from "@/app/components/MagicEffect/MagicEffect";
+import MagicEffect from '@/app/components/MagicEffect/MagicEffect';
 
 const HomePage: React.FC = () => {
-  // Removed DOM manipulation - now handled by CSS
-  
   return (
       <>
         <section className="about-area">
@@ -18,16 +16,16 @@ const HomePage: React.FC = () => {
                   <Link className="overlay-link" href="/about"></Link>
                   <Image src="/images/bg1.png" alt="" className="bg-img" fill style={{ objectFit: 'cover' }} />
                   <div className="img-box">
-                    <Image src="/images/LOGO/pavlopic3.png" alt="About Me" width={300} height={300} style={{ width: '100%', height: 'auto' }} loading="lazy" />
+                    <Image src="/images/LOGO/anastasiia.png" alt="Anastasiia Horbachova" width={300} height={300} style={{ width: '100%', height: 'auto' }} loading="lazy" />
                   </div>
                   <div className="infos">
                     <h4></h4>
-                    <h1>Pavlo Bondarenko</h1>
+                    <h1>Anastasiia Horbachova</h1>
                     <p className="text-lg">
-                      <i style={{fontSize: '0.95rem'}}>Product @ Xe.com</i>
+                      <i style={{ fontSize: '0.95rem' }}>Full Stack Developer</i>
                     </p>
-                    <Link href="#" className="about-btn" onClick={(e) => e.preventDefault()}>
-                      <img src="/images/icon.svg" alt=""/>
+                    <Link href="/about" className="about-btn">
+                      <img src="/images/icon.svg" alt="" />
                     </Link>
                   </div>
                 </div>
@@ -40,24 +38,18 @@ const HomePage: React.FC = () => {
                       <div className="marquee">
                         <div>
                           <span>
-                            {/* PM/Business Tools */}
-                            <Image src="/images/jira.png" height={17} width={17} alt="Jira" loading="lazy" style={{ display: 'inline-block' }}/> <b>JIRA</b> <Image src="/images/star1.svg" height={17} width={17} alt="" loading="lazy" style={{ display: 'inline-block' }}/>
-                            <Image src="/images/figma.png" height={17} width={17} alt="Figma" loading="lazy" style={{ display: 'inline-block' }}/> <b>FIGMA</b> <Image src="/images/star1.svg" height={17} width={17} alt="" loading="lazy" style={{ display: 'inline-block' }}/>
-                            <Image src="/images/powerbi.png" height={17} width={17} alt="PowerBI" loading="lazy" style={{ display: 'inline-block' }}/> <b>POWER BI</b> <Image src="/images/star1.svg" height={17} width={17} alt="" loading="lazy" style={{ display: 'inline-block' }}/>
-                            <Image src="/images/amplitude.png" height={17} width={17} alt="Amplitude" loading="lazy" style={{ display: 'inline-block' }}/> <b>Amplitude</b> <Image src="/images/star1.svg" height={17} width={17} alt="" loading="lazy" style={{ display: 'inline-block' }}/>
-                            
-                            {/* Technical Skills */}
-                            <Image src="/images/python-logo-only.png" height={17} width={17} alt="Python" loading="lazy" style={{ display: 'inline-block' }}/> <b>PYTHON</b> <Image src="/images/star1.svg" height={17} width={17} alt="" loading="lazy" style={{ display: 'inline-block' }}/>
-                            <Image src="/images/Git_icon.png" height={17} width={17} alt="GIT" loading="lazy" style={{ display: 'inline-block' }}/> <b>GIT</b> <Image src="/images/star1.svg" height={17} width={17} alt="" loading="lazy" style={{ display: 'inline-block' }}/>
-                            
-                            {/* Cloud/Infrastructure */}
-                            <Image src="/images/azure.png" height={17} width={17} alt="Azure" loading="lazy" style={{ display: 'inline-block' }}/> <b>AZURE</b> <Image src="/images/star1.svg" height={17} width={17} alt="" loading="lazy" style={{ display: 'inline-block' }}/>
-                            <Image src="/images/aws.png" height={17} width={17} alt="AWS" loading="lazy" style={{ display: 'inline-block' }}/> <b>AWS</b> <Image src="/images/star1.svg" height={17} width={17} alt="" loading="lazy" style={{ display: 'inline-block' }}/>
-                            <Image src="/images/GCP.png" height={17} width={17} alt="GCP" loading="lazy" style={{ display: 'inline-block' }}/> <b>GCP</b> <Image src="/images/star1.svg" height={17} width={17} alt="" loading="lazy" style={{ display: 'inline-block' }}/>
-                            
-                            {/* Other Relevant Skills */}
-                            <Image src="/images/linux.png" height={17} width={17} alt="Linux" loading="lazy" style={{ display: 'inline-block' }}/> <b>LINUX</b> <Image src="/images/star1.svg" height={17} width={17} alt="" loading="lazy" style={{ display: 'inline-block' }}/>
-                            <Image src="/images/davinciresolve.png" height={17} width={17} alt="DaVinci Resolve" loading="lazy" style={{ display: 'inline-block' }}/> <b>DAVINCI RESOLVE</b> <Image src="/images/star1.svg" height={17} width={17} alt="" loading="lazy" style={{ display: 'inline-block' }}/>
+                            <b>REACT 19</b> <Image src="/images/star1.svg" height={17} width={17} alt="" loading="lazy" style={{ display: 'inline-block' }} />
+                            <b>TYPESCRIPT</b> <Image src="/images/star1.svg" height={17} width={17} alt="" loading="lazy" style={{ display: 'inline-block' }} />
+                            <b>NODE.JS</b> <Image src="/images/star1.svg" height={17} width={17} alt="" loading="lazy" style={{ display: 'inline-block' }} />
+                            <b>POSTGRESQL</b> <Image src="/images/star1.svg" height={17} width={17} alt="" loading="lazy" style={{ display: 'inline-block' }} />
+                            <b>NEXT.JS</b> <Image src="/images/star1.svg" height={17} width={17} alt="" loading="lazy" style={{ display: 'inline-block' }} />
+                            <b>MEDUSAJS</b> <Image src="/images/star1.svg" height={17} width={17} alt="" loading="lazy" style={{ display: 'inline-block' }} />
+                            <b>VUE.JS</b> <Image src="/images/star1.svg" height={17} width={17} alt="" loading="lazy" style={{ display: 'inline-block' }} />
+                            <Image src="/images/python-logo-only.png" height={17} width={17} alt="Python" loading="lazy" style={{ display: 'inline-block' }} /> <b>PYTHON</b> <Image src="/images/star1.svg" height={17} width={17} alt="" loading="lazy" style={{ display: 'inline-block' }} />
+                            <Image src="/images/Git_icon.png" height={17} width={17} alt="GIT" loading="lazy" style={{ display: 'inline-block' }} /> <b>GIT</b> <Image src="/images/star1.svg" height={17} width={17} alt="" loading="lazy" style={{ display: 'inline-block' }} />
+                            <Image src="/images/azure.png" height={17} width={17} alt="Azure" loading="lazy" style={{ display: 'inline-block' }} /> <b>AZURE</b> <Image src="/images/star1.svg" height={17} width={17} alt="" loading="lazy" style={{ display: 'inline-block' }} />
+                            <b>DOCKER</b> <Image src="/images/star1.svg" height={17} width={17} alt="" loading="lazy" style={{ display: 'inline-block' }} />
+                            <b>TAILWIND</b> <Image src="/images/star1.svg" height={17} width={17} alt="" loading="lazy" style={{ display: 'inline-block' }} />
                           </span>
                         </div>
                       </div>
@@ -69,7 +61,7 @@ const HomePage: React.FC = () => {
                       <div className="about-crenditials-box info-box shadow-box h-full">
                         <Link className="overlay-link" href="/about"></Link>
                         <Image src="/images/bg1.png" alt="" className="bg-img" fill style={{ objectFit: 'cover' }} />
-                        <Image src="/images/pbsignature.png" alt="Pavlo Bondarenko signature" width={400} height={200} style={{ width: '100%', height: 'auto' }} loading="lazy" />
+                        <Image src="/images/LOGO/aboutme_anastasiia.png" alt="About Me" width={400} height={200} style={{ width: '100%', height: 'auto' }} loading="lazy" />
                         <div className="d-flex align-items-center justify-content-between">
                           <div className="infos">
                             <h4>Credentials</h4>
@@ -77,7 +69,7 @@ const HomePage: React.FC = () => {
                           </div>
 
                           <Link href="/about" className="about-btn">
-                            <img src="/images/icon.svg" alt=""/>
+                            <img src="/images/icon.svg" alt="" />
                           </Link>
 
                         </div>
@@ -95,8 +87,8 @@ const HomePage: React.FC = () => {
                             <h2>Projects</h2>
                           </div>
 
-                          <Link href="#" className="about-btn" onClick={(e) => e.preventDefault()}>
-                            <img src="/images/icon.svg" alt=""/>
+                          <Link href="/projects" className="about-btn">
+                            <img src="/images/icon.svg" alt="" />
                           </Link>
 
                         </div>
@@ -113,18 +105,20 @@ const HomePage: React.FC = () => {
                 <div className="blog-service-profile-wrap d-flex gap-24">
                   <div data-aos="zoom-in">
                     <div className="about-blog-box info-box shadow-box h-full">
-                      <Link target="_blank" rel="noopener noreferrer" href="https://www.youtube.com/@OfficialCodeVoyage"
-                         className="overlay-link"></Link>
-                      <img src="/images/bg1.png" alt="" className="bg-img"/>
-                      <Image src="/images/yt1.png" height={126} width={200} alt="YouTube channel - OfficialCodeVoyage" style={{opacity: '1', width: 'auto', height: 'auto', maxWidth: '200px'}} loading="lazy" />
+                      <Link target="_blank" rel="noopener noreferrer" href="https://github.com/GreenFields-taster"
+                            className="overlay-link"></Link>
+                      <img src="/images/bg1.png" alt="" className="bg-img" />
+                      <div style={{ padding: '24px', textAlign: 'center' }}>
+                        <i className="iconoir-github" style={{ fontSize: '48px', color: '#98D2E6' }}></i>
+                      </div>
                       <div className="d-flex align-items-center justify-content-between">
                         <div className="infos">
-                          <h4>My hobby</h4>
-                          <h2>YouTube</h2>
+                          <h4>Open Source</h4>
+                          <h2>GitHub</h2>
                         </div>
 
-                        <Link href="https://www.youtube.com/@OfficialCodeVoyage" target="_blank" rel="noopener noreferrer" className="about-btn">
-                          <img src="/images/icon.svg" alt=""/>
+                        <Link href="https://github.com/GreenFields-taster" target="_blank" rel="noopener noreferrer" className="about-btn">
+                          <img src="/images/icon.svg" alt="" />
                         </Link>
 
                       </div>
@@ -133,71 +127,37 @@ const HomePage: React.FC = () => {
 
                   <div data-aos="zoom-in" className="flex-1">
                     <div className="about-services-box info-box shadow-box h-full">
-                      <img src="/images/bg1.png" alt="" className="bg-img"/>
-
+                      <img src="/images/bg1.png" alt="" className="bg-img" />
                       <div className="d-flex align-items-center justify-content-between magic-container">
-
-
-          {/*              <script type="x-shader/x-vertex" id="vertexshader">*/}
-          {/*                {`*/}
-          {/*  attribute float size;*/}
-          {/*  attribute vec3 customColor;*/}
-          {/*  varying vec3 vColor;*/}
-
-          {/*  void main() {*/}
-          {/*    vColor = customColor;*/}
-          {/*    vec4 mvPosition = modelViewMatrix * vec4( position, 1.0 );*/}
-          {/*    gl_PointSize = size * ( 300.0 / -mvPosition.z );*/}
-          {/*    gl_Position = projectionMatrix * mvPosition;*/}
-          {/*  }*/}
-          {/*`}*/}
-          {/*              </script>*/}
-
-          {/*              <script type="x-shader/x-fragment" id="fragmentshader">*/}
-          {/*                {`*/}
-          {/*  uniform vec3 color;*/}
-          {/*  uniform sampler2D pointTexture;*/}
-          {/*  varying vec3 vColor;*/}
-
-          {/*  void main() {*/}
-          {/*    gl_FragColor = vec4( color * vColor, 1.0 );*/}
-          {/*    gl_FragColor = gl_FragColor * texture2D( pointTexture, gl_PointCoord );*/}
-          {/*  }*/}
-          {/*`}*/}
-          {/*              </script>*/}
-
-                          <MagicEffect/>
-
-
+                        <MagicEffect />
                       </div>
                     </div>
                   </div>
 
                   <div data-aos="zoom-in">
                     <div className="about-profile-box info-box shadow-box h-full">
-                      <img src="/images/bg1.png" alt="" className="bg-img"/>
+                      <img src="/images/bg1.png" alt="" className="bg-img" />
                       <div className="inner-profile-icons shadow-box">
                         <Link target="_blank" rel="noopener noreferrer" className="linkedln"
-                              href="https://www.linkedin.com/in/mrbondarenko/">
+                              href="https://www.linkedin.com/in/anastasiia-horbachova/">
                           <i className="iconoir-linkedin"></i>
                         </Link>
-                        <Link target="_blank" rel="noopener noreferrer"
-                              href="https://www.instagram.com/pasha.369.bond/">
-                          <i className="iconoir-instagram"></i>
-                        </Link>
-                        <Link target="_blank" rel="noopener noreferrer" href="https://github.com/OfficialCodeVoyage">
+                        <Link target="_blank" rel="noopener noreferrer" href="https://github.com/GreenFields-taster">
                           <i className="iconoir-github"></i>
+                        </Link>
+                        <Link target="_blank" rel="noopener noreferrer" href="https://t.me/+380681813776">
+                          <i className="iconoir-send-mail"></i>
                         </Link>
 
                       </div>
                       <div className="d-flex align-items-center justify-content-between">
                         <div className="infos">
-                          <h4>Let's Connect</h4>
+                          <h4>Let&apos;s Connect</h4>
                           <h2>My Social Profiles</h2>
                         </div>
 
                         <Link href="/contact" className="about-btn">
-                          <img src="/images/icon.svg" alt=""/>
+                          <img src="/images/icon.svg" alt="" />
                         </Link>
 
                       </div>
@@ -213,21 +173,21 @@ const HomePage: React.FC = () => {
               <div className="col-md-6" data-aos="zoom-in">
 
                 <div className="about-client-box info-box shadow-box">
-                  <img src="/images/bg1.png" alt="BG" className="bg-img"/>
+                  <img src="/images/bg1.png" alt="BG" className="bg-img" />
                   <div className="clients d-flex align-items-start gap-24 justify-content-center">
                     <div className="client-item client-item-bg1">
-                      <h2>04</h2>
-                      <p>Years <br/>Experience</p>
+                      <h2>03+</h2>
+                      <p>Years <br />Experience</p>
                     </div>
 
                     <div className="client-item client-item-bg2">
                       <h2><i className="iconoir-heart-solid"></i></h2>
-                      <p>MADE <br/>WITH LOVE</p>
+                      <p>MADE <br />WITH LOVE</p>
                     </div>
 
                     <div className="client-item client-item-bg3">
-                      <h2>+76</h2>
-                      <p>Total <br/>Projects</p>
+                      <h2>06</h2>
+                      <p>Projects <br />Delivered</p>
                     </div>
                   </div>
                 </div>
@@ -239,9 +199,9 @@ const HomePage: React.FC = () => {
                   <Link className="overlay-link" href="/contact"></Link>
                   <Image src="/images/bg1.png" alt="" className="bg-img" fill style={{ objectFit: 'cover' }} />
                   <Image src="/images/icon2.png" alt="" className="star-icon" width={100} height={100} style={{ width: 'auto', height: 'auto' }} loading="lazy" />
-                  <h2>Let's <br/>work <span>together.</span></h2>
-                  <Link href="#" className="about-btn" onClick={(e) => e.preventDefault()}>
-                    <img src="/images/icon.svg" alt=""/>
+                  <h2>Let&apos;s <br />work <span>together.</span></h2>
+                  <Link href="/contact" className="about-btn">
+                    <img src="/images/icon.svg" alt="" />
                   </Link>
                 </div>
 

@@ -2,78 +2,66 @@ import Script from 'next/script';
 
 export default function JsonLd() {
   const structuredData = [
-    // Enhanced Person Schema with work history and education
+    // Person Schema with work history and education
     {
       '@context': 'https://schema.org',
       '@type': 'Person',
-      name: 'Pavlo Bondarenko',
-      url: 'https://pavlobondarenko.net',
-      jobTitle: 'Associate Product Manager',
-      worksFor: {
-        '@type': 'Organization',
-        name: 'Xe.com',
-        url: 'https://www.xe.com',
-        description: 'Leading currency services and international money transfers',
-      },
-      image: 'https://pavlobondarenko.net/images/about_me_profile_pic.png',
+      name: 'Anastasiia Horbachova',
+      url: 'https://anastasiiahorbachova.com',
+      jobTitle: 'Full Stack Developer',
+      image: 'https://anastasiiahorbachova.com/images/LOGO/anastasiia.png',
       address: {
         '@type': 'PostalAddress',
-        addressLocality: 'Denver',
-        addressRegion: 'CO',
-        addressCountry: 'US',
+        addressLocality: 'Kyiv',
+        addressCountry: 'UA',
       },
       alumniOf: [
         {
           '@type': 'EducationalOrganization',
-          name: 'University of North Texas',
-          url: 'https://www.unt.edu',
+          name: 'National University «Zaporizhzhia Polytechnic»',
+          url: 'https://zp.edu.ua/',
         },
         {
           '@type': 'EducationalOrganization',
-          name: 'Odesa Polytechnic National University',
-          url: 'https://op.edu.ua/en',
+          name: 'Zaporizhzhia Electrotechnical Professional College',
         },
       ],
       hasOccupation: [
         {
           '@type': 'Occupation',
-          name: 'Associate Product Manager',
+          name: 'Full Stack Developer',
           occupationLocation: {
             '@type': 'City',
-            name: 'Denver, Colorado',
-          },
-          estimatedSalary: {
-            '@type': 'MonetaryAmountDistribution',
-            name: 'Product Manager Salary',
-            currency: 'USD',
+            name: 'Kyiv, Ukraine',
           },
         },
       ],
       sameAs: [
-        'https://github.com/OfficialCodeVoyage',
-        'https://www.linkedin.com/in/mrbondarenko/',
-        'https://www.instagram.com/pasha.369.bond/',
-        'https://www.youtube.com/@OfficialCodeVoyage',
+        'https://github.com/GreenFields-taster',
+        'https://www.linkedin.com/in/anastasiia-horbachova/',
+        'https://t.me/+380681813776',
       ],
       knowsAbout: [
-        'Product Management',
-        'Product Strategy',
+        'Full Stack Development',
         'Web Development',
-        'Cloud Computing',
-        'Azure',
-        'AWS',
-        'GCP',
-        'Python',
         'React',
+        'React 19',
         'Next.js',
-        'JavaScript',
         'TypeScript',
+        'JavaScript',
+        'Node.js',
+        'Express.js',
+        'MedusaJS',
+        'PostgreSQL',
+        'MongoDB',
+        'Docker',
+        'Vue.js',
         'Frontend Development',
         'Backend Development',
-        'AI Development',
-        'Machine Learning',
-        'Healthcare Technology',
-        'Fintech',
+        'E-commerce',
+        'Payment Integration',
+        'REST API Design',
+        'CI/CD',
       ],
     },
 
@@ -81,22 +69,14 @@ export default function JsonLd() {
     {
       '@context': 'https://schema.org',
       '@type': 'WebSite',
-      name: 'Pavlo Bondarenko Portfolio',
-      url: 'https://pavlobondarenko.net',
-      description: 'Personal portfolio and project showcase of Pavlo Bondarenko - Associate Product Manager at Xe.com',
+      name: 'Anastasiia Horbachova Portfolio',
+      url: 'https://anastasiiahorbachova.com',
+      description: 'Personal portfolio and project showcase of Anastasiia Horbachova — Full Stack Developer based in Kyiv, Ukraine.',
       author: {
         '@type': 'Person',
-        name: 'Pavlo Bondarenko',
+        name: 'Anastasiia Horbachova',
       },
       inLanguage: 'en-US',
-      potentialAction: {
-        '@type': 'SearchAction',
-        target: {
-          '@type': 'EntryPoint',
-          urlTemplate: 'https://pavlobondarenko.net/?search={search_term_string}',
-        },
-        'query-input': 'required name=search_term_string',
-      },
     },
 
     // ProfilePage Schema
@@ -105,8 +85,8 @@ export default function JsonLd() {
       '@type': 'ProfilePage',
       mainEntity: {
         '@type': 'Person',
-        name: 'Pavlo Bondarenko',
-        url: 'https://pavlobondarenko.net',
+        name: 'Anastasiia Horbachova',
+        url: 'https://anastasiiahorbachova.com',
       },
     },
 
@@ -119,25 +99,25 @@ export default function JsonLd() {
           '@type': 'ListItem',
           position: 1,
           name: 'Home',
-          item: 'https://pavlobondarenko.net',
+          item: 'https://anastasiiahorbachova.com',
         },
         {
           '@type': 'ListItem',
           position: 2,
           name: 'About',
-          item: 'https://pavlobondarenko.net/about',
+          item: 'https://anastasiiahorbachova.com/about',
         },
         {
           '@type': 'ListItem',
           position: 3,
           name: 'Projects',
-          item: 'https://pavlobondarenko.net/projects',
+          item: 'https://anastasiiahorbachova.com/projects',
         },
         {
           '@type': 'ListItem',
           position: 4,
           name: 'Contact',
-          item: 'https://pavlobondarenko.net/contact',
+          item: 'https://anastasiiahorbachova.com/contact',
         },
       ],
     },
@@ -146,21 +126,18 @@ export default function JsonLd() {
     {
       '@context': 'https://schema.org',
       '@type': 'ItemList',
-      name: 'Pavlo Bondarenko Projects Portfolio',
-      description: '76+ innovative projects in AI, healthcare, fintech, and more',
-      numberOfItems: 10,
+      name: 'Anastasiia Horbachova Projects Portfolio',
+      description: 'Full-stack projects including e-commerce, fintech, medical consulting, and travel booking platforms.',
+      numberOfItems: 6,
       itemListElement: [
         {
           '@type': 'ListItem',
           position: 1,
           item: {
             '@type': 'SoftwareApplication',
-            name: 'PrescribeRX',
-            description: 'Advanced Prescription Management mobile application',
-            applicationCategory: 'HealthApplication',
-            operatingSystem: 'iOS, Android',
-            url: 'https://devpost.com/software/prescriberx',
-            screenshot: 'https://pavlobondarenko.net/images/projects/update5172025/v1/prescriberx.png',
+            name: 'BC Fischer',
+            description: 'Bilingual corporate website for an investment & construction company, custom i18n, Framer Motion animations.',
+            applicationCategory: 'BusinessApplication',
           },
         },
         {
@@ -168,11 +145,9 @@ export default function JsonLd() {
           position: 2,
           item: {
             '@type': 'SoftwareApplication',
-            name: 'COUGAR (UH) Bot',
-            description: 'University Helper AI Bot using RAG technology',
-            applicationCategory: 'EducationalApplication',
-            url: 'https://devpost.com/software/tbd-tmzb5j',
-            screenshot: 'https://pavlobondarenko.net/images/projects/update5172025/v1/cougargpt.png',
+            name: 'Just Sleep',
+            description: 'Full-stack e-commerce on React 19 + MedusaJS v2 + PostgreSQL with payment (WayForPay), delivery integrations, and auth.',
+            applicationCategory: 'ShoppingApplication',
           },
         },
         {
@@ -180,11 +155,9 @@ export default function JsonLd() {
           position: 3,
           item: {
             '@type': 'SoftwareApplication',
-            name: 'NurseAI',
-            description: 'Emergency Button with AI features for healthcare',
+            name: 'BioSafe',
+            description: 'Full-stack website for medical & veterinary lab consulting with reCAPTCHA v3 and Google Maps integration.',
             applicationCategory: 'HealthApplication',
-            url: 'https://devpost.com/software/nurseai-gr7p84',
-            screenshot: 'https://pavlobondarenko.net/images/projects/update5172025/v1/nurseai.png',
           },
         },
         {
@@ -192,11 +165,9 @@ export default function JsonLd() {
           position: 4,
           item: {
             '@type': 'SoftwareApplication',
-            name: 'AMBER ALERT + TESLA',
-            description: 'Child Safety & Vehicle Integration using OpenCV and PyTorch',
-            applicationCategory: 'SafetyApplication',
-            url: 'https://devpost.com/software/pavlo_bondarenko_hello_world',
-            screenshot: 'https://pavlobondarenko.net/images/projects/update5172025/v1/ambertesla.png',
+            name: 'TD Capital Market',
+            description: 'Bilingual (EN/UK) construction company website with optimized 350+ photo gallery.',
+            applicationCategory: 'BusinessApplication',
           },
         },
         {
@@ -204,11 +175,9 @@ export default function JsonLd() {
           position: 5,
           item: {
             '@type': 'SoftwareApplication',
-            name: 'SizeMe: eCommerce',
-            description: 'Virtual Fitting Room for Online Shopping using OpenCV and Azure Cloud',
-            applicationCategory: 'ShoppingApplication',
-            url: 'https://devpost.com/software/e-commerce-app-b5lrem',
-            screenshot: 'https://pavlobondarenko.net/images/projects/update5172025/v1/SizeMeProject.png',
+            name: 'Cryptobit',
+            description: 'Cryptocurrency exchange platform with real-time chat via SignalR, CoinGecko API, and admin analytics.',
+            applicationCategory: 'FinanceApplication',
           },
         },
         {
@@ -216,101 +185,12 @@ export default function JsonLd() {
           position: 6,
           item: {
             '@type': 'SoftwareApplication',
-            name: 'AstrosDebugger',
-            description: 'Data-Driven Debugging Tool - Data Science Project',
-            applicationCategory: 'DeveloperApplication',
-            url: 'https://devpost.com/software/tbd-znafp1',
-            screenshot: 'https://pavlobondarenko.net/images/projects/update5172025/v1/astros.png',
-          },
-        },
-        {
-          '@type': 'ListItem',
-          position: 7,
-          item: {
-            '@type': 'SoftwareApplication',
-            name: '$SeeTheFuture',
-            description: 'AI Stock Market Predictor - Fintech Application',
-            applicationCategory: 'FinanceApplication',
-            url: 'https://devpost.com/software/seethefuture',
-            screenshot: 'https://pavlobondarenko.net/images/projects/update5172025/v1/seethefuture.png',
-          },
-        },
-        {
-          '@type': 'ListItem',
-          position: 8,
-          item: {
-            '@type': 'SoftwareApplication',
-            name: 'RestoreIO',
-            description: 'After Surgery Recovery Assistant using LLM and OpenCV',
-            applicationCategory: 'HealthApplication',
-            url: 'https://devpost.com/software/tbd-ir3qd5',
-            screenshot: 'https://pavlobondarenko.net/images/projects/update5172025/v1/restoreio.png',
-          },
-        },
-        {
-          '@type': 'ListItem',
-          position: 9,
-          item: {
-            '@type': 'SoftwareApplication',
-            name: 'MemoryPalace',
-            description: 'Helping seniors preserve their memories - LLM + Game',
-            applicationCategory: 'HealthApplication',
-            url: 'https://devpost.com/software/memory-palace-bnofj5',
-            screenshot: 'https://pavlobondarenko.net/images/projects/update5172025/v1/memorypalace.png',
+            name: 'BusTour',
+            description: 'Legacy travel booking platform frontend redesign with Vue.js.',
+            applicationCategory: 'TravelApplication',
           },
         },
       ],
-    },
-
-    // Organization Schema - Xe.com (Current Employer)
-    {
-      '@context': 'https://schema.org',
-      '@type': 'Organization',
-      name: 'Xe.com',
-      url: 'https://www.xe.com',
-      description: 'Leading currency services and international money transfers',
-      employee: {
-        '@type': 'Person',
-        name: 'Pavlo Bondarenko',
-        jobTitle: 'Associate Product Manager',
-      },
-    },
-
-    // Organization Schema - QIT Software (Previous Employer)
-    {
-      '@context': 'https://schema.org',
-      '@type': 'Organization',
-      name: 'QIT Software',
-      url: 'https://qit.software/',
-      description: 'Software development and cloud solutions company',
-      alumni: {
-        '@type': 'Person',
-        name: 'Pavlo Bondarenko',
-      },
-    },
-
-    // EducationalOrganization Schema - University of North Texas
-    {
-      '@context': 'https://schema.org',
-      '@type': 'EducationalOrganization',
-      name: 'University of North Texas',
-      url: 'https://www.unt.edu',
-      alumni: {
-        '@type': 'Person',
-        name: 'Pavlo Bondarenko',
-      },
-    },
-
-    // EducationalOrganization Schema - Odesa Polytechnic
-    {
-      '@context': 'https://schema.org',
-      '@type': 'EducationalOrganization',
-      name: 'Odesa Polytechnic National University',
-      url: 'https://op.edu.ua/en',
-      alumni: {
-        '@type': 'Person',
-        name: 'Pavlo Bondarenko',
-      },
     },
   ];
 
@@ -322,4 +202,4 @@ export default function JsonLd() {
       strategy="afterInteractive"
     />
   );
-} 
+}

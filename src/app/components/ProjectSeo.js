@@ -7,7 +7,7 @@ export default function ProjectSeo({ name, description, images = [], url }) {
       productName={name}
       images={images}
       description={description}
-      brand="Pavlo Bondarenko"
+      brand="Anastasiia Horbachova"
       offers={[]}
       aggregateRating={{
         ratingValue: '5',

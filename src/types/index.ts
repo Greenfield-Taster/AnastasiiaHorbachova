@@ -1,4 +1,4 @@
-// Global type definitions for the Pavel Bondarenko portfolio
+// Global type definitions for the Anastasiia Horbachova portfolio
 
 // Project type definition
 export interface Project {
