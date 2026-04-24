@@ -48,7 +48,6 @@ const AboutPage: React.FC = () => {
                     <div className="row mt-24">
                         <div className="col-md-12" data-aos="zoom-in">
                             <div className="about-skills shadow-box" style={{ padding: '32px', position: 'relative' }}>
-                                <img src="/images/bg1.png" alt="" className="bg-img" />
                                 <h3 style={{ marginBottom: '16px' }}>SKILLS</h3>
                                 <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: '20px' }}>
                                     <div>
@@ -144,7 +143,6 @@ const AboutPage: React.FC = () => {
                     <div className="row mt-24">
                         <div className="col-md-12" data-aos="zoom-in">
                             <div className="about-open-source shadow-box" style={{ padding: '32px', position: 'relative' }}>
-                                <img src="/images/bg1.png" alt="" className="bg-img" />
                                 <h3 style={{ marginBottom: '16px' }}>OPEN SOURCE</h3>
                                 <ul style={{ listStyle: 'none', padding: 0 }}>
                                     <li style={{ marginBottom: '24px' }}>
