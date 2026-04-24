@@ -2,7 +2,6 @@
 // Centralized hardcoded values — edit here, propagates everywhere.
 
 // Internal Routes
-// Note: BLOG/BLOG_DETAILS kept until Phase 11 deletes the routes (avoid mid-plan build breaks).
 export const ROUTES = {
   HOME: '/',
   ABOUT: '/about',
@@ -10,8 +9,6 @@ export const ROUTES = {
   CONTACT: '/contact',
   CREDENTIALS: '/credentials',
   WORK_DETAILS: '/work-details',
-  BLOG: '/blog',                // removed in Phase 11
-  BLOG_DETAILS: '/blog-details', // removed in Phase 11
 } as const;
 
 // External Links

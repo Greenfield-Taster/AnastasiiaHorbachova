@@ -65,8 +65,8 @@ const Header: React.FC = () => {
                         <Link
                             href="/"
                             className="logo"
-                            title="Pavlo Bondarenko - Product Manager & Developer"
-                            aria-label="Pavlo Bondarenko homepage"
+                            title="Anastasiia Horbachova - Product Manager & Developer"
+                            aria-label="Anastasiia Horbachova homepage"
                         >
                             <span className={`logo-text ${ralewayDots.className}`}>Hello World!</span>
                         </Link>
@@ -77,7 +77,7 @@ const Header: React.FC = () => {
                                     <Link
                                         href="/"
                                         onClick={handleToggleMenu}
-                                        title="Go to homepage - Pavlo Bondarenko Portfolio"
+                                        title="Go to homepage - Anastasiia Horbachova Portfolio"
                                         aria-label="Homepage"
                                     >
                                         Home
@@ -87,7 +87,7 @@ const Header: React.FC = () => {
                                     <Link
                                         href="/about"
                                         onClick={handleToggleMenu}
-                                        title="Learn about Pavlo Bondarenko - Experience, Education & Skills"
+                                        title="Learn about Anastasiia Horbachova - Experience, Education & Skills"
                                         aria-label="About page"
                                     >
                                         About
@@ -97,7 +97,7 @@ const Header: React.FC = () => {
                                     <Link
                                         href="/projects"
                                         onClick={handleToggleMenu}
-                                        title="View Pavlo's portfolio - 76+ projects in AI, Healthcare & Fintech"
+                                        title="View Anastasiia's portfolio - Full-stack projects in E-commerce, Fintech & Construction"
                                         aria-label="Projects portfolio"
                                     >
                                         My Projects
@@ -107,7 +107,7 @@ const Header: React.FC = () => {
                                     <Link
                                         href="/contact"
                                         onClick={handleToggleMenu}
-                                        title="Contact Pavlo Bondarenko - Get in touch for opportunities"
+                                        title="Contact Anastasiia Horbachova - Get in touch for opportunities"
                                         aria-label="Contact page"
                                     >
                                         Contact
@@ -117,7 +117,7 @@ const Header: React.FC = () => {
                         </nav>
 
                         <Link 
-                            href="https://www.linkedin.com/in/mrbondarenko/" 
+                            href="https://www.linkedin.com/in/anastasiia-horbachova/" 
                             target="_blank"
                             rel="noopener noreferrer"
                             className="linkedin-btn-glass"

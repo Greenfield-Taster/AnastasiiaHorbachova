@@ -11,7 +11,7 @@ const Footer: React.FC = () => {
                                 <li>
                                     <Link
                                         href="/"
-                                        title="Homepage - Pavlo Bondarenko Portfolio"
+                                        title="Homepage - Anastasiia Horbachova Portfolio"
                                         aria-label="Go to homepage"
                                     >
                                         Home
@@ -20,8 +20,8 @@ const Footer: React.FC = () => {
                                 <li>
                                     <Link
                                         href="/about"
-                                        title="About Pavlo Bondarenko - Experience & Skills"
-                                        aria-label="Learn more about Pavlo"
+                                        title="About Anastasiia Horbachova - Experience & Skills"
+                                        aria-label="Learn more about Anastasiia"
                                     >
                                         About
                                     </Link>
@@ -29,7 +29,7 @@ const Footer: React.FC = () => {
                                 <li>
                                     <Link
                                         href="/projects"
-                                        title="View Projects Portfolio - 76+ Innovative Projects"
+                                        title="View Projects Portfolio - Full-Stack Projects"
                                         aria-label="Browse project portfolio"
                                     >
                                         My Projects
@@ -38,22 +38,22 @@ const Footer: React.FC = () => {
                                 <li>
                                     <Link
                                         href="/contact"
-                                        title="Contact Pavlo - Get in Touch"
-                                        aria-label="Contact Pavlo Bondarenko"
+                                        title="Contact Anastasiia - Get in Touch"
+                                        aria-label="Contact Anastasiia Horbachova"
                                     >
                                         Contact
                                     </Link>
                                 </li>
                             </ul>
                         </nav>
-                        <p className="copyright" style={{marginTop: '-20px'}}>
-                            3.6.9 &copy; Created with love by <span><a
-                                href="https://www.linkedin.com/in/mrbondarenko/"
+                        <p className="copyright" style={{ marginTop: '-20px' }}>
+                            &copy; {new Date().getFullYear()} Anastasiia Horbachova · <span><a
+                                href="https://www.linkedin.com/in/anastasiia-horbachova/"
                                 target="_blank"
                                 rel="noopener noreferrer"
-                                title="Connect with Pavlo Bondarenko on LinkedIn"
-                                aria-label="Pavlo Bondarenko LinkedIn profile"
-                            >Pavlo Bondarenko</a></span>
+                                title="Connect with Anastasiia Horbachova on LinkedIn"
+                                aria-label="Anastasiia Horbachova LinkedIn profile"
+                            >LinkedIn</a></span>
                         </p>
                     </div>
                 </div>

@@ -1,7 +1,7 @@
 'use client';
-import Form from '../../components/Form/Form'
+import Form from '../../components/Form/Form';
 import '../../components/Background/bg_style.css';
-import {useEffect} from "react";
+import { useEffect } from 'react';
 
 import AOS from 'aos';
 import 'aos/dist/aos.css';
@@ -30,37 +30,40 @@ const ContactPage: React.FC = () => {
                                             <i className="iconoir-map-pin"></i>
                                         </div>
                                         <div className="right">
-                                            <span>From</span>
-                                            <h4>Odesa, Ukraine</h4>
+                                            <span>Based in</span>
+                                            <h4>Kyiv, Ukraine</h4>
                                         </div>
                                     </li>
                                     <li className="d-flex align-items-center" data-aos="zoom-in">
                                         <div className="icon-box shadow-box">
-                                            <i className="iconoir-map-pin"></i>
+                                            <i className="iconoir-mail"></i>
                                         </div>
                                         <div className="right">
-                                            <span>Live in</span>
-                                            <h4>Denver, Colorado</h4>
+                                            <span>Email</span>
+                                            <h4><a href="mailto:horbachova.site@gmail.com" style={{ color: 'inherit' }}>horbachova.site@gmail.com</a></h4>
+                                        </div>
+                                    </li>
+                                    <li className="d-flex align-items-center" data-aos="zoom-in">
+                                        <div className="icon-box shadow-box">
+                                            <i className="iconoir-phone"></i>
+                                        </div>
+                                        <div className="right">
+                                            <span>Telegram</span>
+                                            <h4><a href="https://t.me/+380681813776" target="_blank" rel="noopener noreferrer" style={{ color: 'inherit' }}>+380 68 181 37 76</a></h4>
                                         </div>
                                     </li>
                                 </ul>
 
                                 <h3 data-aos="fade-up">Social Info</h3>
                                 <ul className="social-links d-flex align-center" data-aos="zoom-in">
-                                    <li><a className="shadow-box" href="https://www.linkedin.com/in/mrbondarenko/"
-                                           target="_blank" rel="noopener noreferrer"><i className="iconoir-linkedin"></i></a></li>
-                                    <li><a className="shadow-box" href="https://www.instagram.com/pasha___bond/"
-                                           target="_blank" rel="noopener noreferrer"><i className="iconoir-instagram"></i></a></li>
-                                    <li><a className="shadow-box" href="https://github.com/OfficialCodeVoyage"
-                                           target="_blank" rel="noopener noreferrer"><i className="iconoir-github"></i></a></li>
-                                    <li><a className="shadow-box" href="https://www.youtube.com/@OfficialCodeVoyage"
-                                           target="_blank" rel="noopener noreferrer"><i className="iconoir-youtube"></i></a></li>
-
+                                    <li><a className="shadow-box" href="https://www.linkedin.com/in/anastasiia-horbachova/" target="_blank" rel="noopener noreferrer"><i className="iconoir-linkedin"></i></a></li>
+                                    <li><a className="shadow-box" href="https://github.com/GreenFields-taster" target="_blank" rel="noopener noreferrer"><i className="iconoir-github"></i></a></li>
+                                    <li><a className="shadow-box" href="https://t.me/+380681813776" target="_blank" rel="noopener noreferrer"><i className="iconoir-send-mail"></i></a></li>
                                 </ul>
 
                             </div>
 
-                            <Form/>
+                            <Form />
 
                         </div>
                     </div>
