@@ -23,7 +23,7 @@ const AboutPage: React.FC = () => {
                             <div className="about-image-box shadow-box">
                                 <img src="/images/bg1.png" alt="" className="bg-img" />
                                 <div className="image-inner">
-                                    <img src="/images/LOGO/aboutme_anastasiia.png" alt="Anastasiia Horbachova" />
+                                    <img src="/images/LOGO/anastasiia.png" alt="Anastasiia Horbachova" />
                                 </div>
                             </div>
                         </div>

@@ -19,7 +19,7 @@ export const metadata = {
         description: '3+ years of full-stack development experience across 6+ projects. Kyiv, Ukraine.',
         images: [
             {
-                url: 'https://anastasiiahorbachova.com/images/LOGO/aboutme_anastasiia.png',
+                url: 'https://anastasiiahorbachova.com/images/LOGO/anastasiia.png',
                 width: 1200,
                 height: 630,
                 alt: 'Anastasiia Horbachova - About Me',
@@ -30,7 +30,7 @@ export const metadata = {
         card: 'summary_large_image',
         title: 'About Anastasiia Horbachova - Full Stack Developer',
         description: 'Full Stack Developer. Building web apps with React, TypeScript, Node.js, and PostgreSQL.',
-        images: ['https://anastasiiahorbachova.com/images/LOGO/aboutme_anastasiia.png'],
+        images: ['https://anastasiiahorbachova.com/images/LOGO/anastasiia.png'],
     },
     alternates: {
         canonical: 'https://anastasiiahorbachova.com/about',
