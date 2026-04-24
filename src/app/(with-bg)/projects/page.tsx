@@ -22,14 +22,13 @@ const ProjectsPage: React.FC = () => {
         AOS.init({ duration: 1500, once: true });
     }, []);
 
-    // Layout mirrors Pavlo's col-md-4 + col-md-8, with explicit arrangement so
-    // BusTour (left) + BioSafe (right) land in the same row as the user requested.
-    const leftColumn: ProjectData[] = [byId('bc-fischer'), byId('just-sleep')];
+    // Featured projects (3 stacked on the left, most prominent): Just Sleep, Cryptobit, BioSafe.
+    // Remaining 3 go into the right column in 2-per-row pairs; BusTour pairs with an invisible spacer.
+    const leftColumn: ProjectData[] = [byId('just-sleep'), byId('cryptobit'), byId('biosafe')];
     const rightColumn: ProjectData[] = [
+        byId('bc-fischer'),
         byId('td-capital-market'),
-        byId('cryptobit'),
         byId('bustour'),
-        byId('biosafe'),
     ];
 
     const renderCard = (project: ProjectData) => (
@@ -82,6 +81,8 @@ const ProjectsPage: React.FC = () => {
                                             {renderCard(project)}
                                         </div>
                                     ))}
+                                    {/* Invisible flex-1 spacer so an orphan card stays at ~50% width */}
+                                    {pair.length === 1 && <div className="flex-1" aria-hidden="true" />}
                                 </div>
                             ))}
                         </div>
