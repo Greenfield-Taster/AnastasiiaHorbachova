@@ -22,12 +22,12 @@ const ProjectsPage: React.FC = () => {
         AOS.init({ duration: 1500, once: true });
     }, []);
 
-    // Featured projects (3 stacked on the left, most prominent): Just Sleep, Cryptobit, BioSafe.
-    // Remaining 3 go into the right column in 2-per-row pairs; BusTour pairs with an invisible spacer.
-    const leftColumn: ProjectData[] = [byId('just-sleep'), byId('cryptobit'), byId('biosafe')];
+    // First visual row (top of each column) = the 3 main projects:
+    //   Just Sleep (left top) + Cryptobit + BioSafe (right top pair).
+    const leftColumn: ProjectData[] = [byId('just-sleep'), byId('bc-fischer'), byId('td-capital-market')];
     const rightColumn: ProjectData[] = [
-        byId('bc-fischer'),
-        byId('td-capital-market'),
+        byId('cryptobit'),
+        byId('biosafe'),
         byId('bustour'),
     ];
 
