@@ -11,7 +11,8 @@ const ProjectsPage: React.FC = () => {
         AOS.init({ duration: 1500, once: true });
     }, []);
 
-    // Two equal columns, 3 stacked each — adjacent-row alignment for all 6 projects.
+    // Mirror Pavlo's visual structure: narrow col-md-4 (left) + wider col-md-8 (right).
+    // Each column stacks 3 items, so cards align row-by-row across columns.
     const leftColumn = projects.slice(0, 3);
     const rightColumn = projects.slice(3);
 
@@ -49,10 +50,13 @@ const ProjectsPage: React.FC = () => {
                         <img src="/images/star-2.png" alt="" /> All Projects <img src="/images/star-2.png" alt="Star" />
                     </h1>
                     <div className="row">
-                        <div className="col-md-6">
+                        <div className="col-md-4">
                             {leftColumn.map(renderCard)}
                         </div>
-                        <div className="col-md-6">
+                        <div className="col-md-8">
+                            <h2 className="section-heading" data-aos="fade-up">
+                                <img src="/images/star-2.png" alt="" /> More Work <img src="/images/star-2.png" alt="Star" />
+                            </h2>
                             {rightColumn.map(renderCard)}
                         </div>
                     </div>

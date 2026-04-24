@@ -16,7 +16,7 @@ const HomePage: React.FC = () => {
                   <Link className="overlay-link" href="/about"></Link>
                   <Image src="/images/bg1.png" alt="" className="bg-img" fill style={{ objectFit: 'cover' }} />
                   <div className="img-box">
-                    <Image src="/images/LOGO/anastasiia.png" alt="Anastasiia Horbachova" width={300} height={300} style={{ width: '100%', height: 'auto' }} loading="lazy" />
+                    <img src="/images/LOGO/anastasiia.png" alt="Anastasiia Horbachova" style={{ width: '100%', height: 'auto' }} loading="lazy" />
                   </div>
                   <div className="infos">
                     <h4></h4>

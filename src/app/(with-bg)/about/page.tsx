@@ -136,11 +136,6 @@ const AboutPage: React.FC = () => {
                                         <h2>Junior Bachelor, Software Engineering</h2>
                                         <p className="type">Zaporizhzhia Electrotechnical Professional College (GPA 95/100)</p>
                                     </li>
-                                    <li>
-                                        <p className="date">2025</p>
-                                        <h2>English B2</h2>
-                                        <p className="type">Duolingo English Test</p>
-                                    </li>
                                 </ul>
                             </div>
                         </div>
@@ -170,35 +165,6 @@ const AboutPage: React.FC = () => {
                                         </h2>
                                         <p style={{ fontSize: '14px', lineHeight: 1.5 }}>
                                             CLI generator for one-page landings with dark/light themes, i18n (UK/EN), Framer Motion animations, and glassmorphism UI. Published as npm package.
-                                        </p>
-                                    </li>
-                                </ul>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div className="row mt-24">
-                        <div className="col-md-12" data-aos="zoom-in">
-                            <div className="about-learning shadow-box" style={{ padding: '32px', position: 'relative' }}>
-                                <img src="/images/bg1.png" alt="" className="bg-img" />
-                                <h3 style={{ marginBottom: '16px' }}>CURRENTLY LEARNING</h3>
-                                <ul style={{ listStyle: 'none', padding: 0 }}>
-                                    <li style={{ marginBottom: '24px' }}>
-                                        <h2 style={{ fontSize: '20px' }}>Recipe AI Assistant</h2>
-                                        <p style={{ fontSize: '14px', lineHeight: 1.5 }}>
-                                            AI web app in progress — exploring LLM integration, structured output parsing, and context management patterns.
-                                        </p>
-                                    </li>
-                                    <li style={{ marginBottom: '24px' }}>
-                                        <h2 style={{ fontSize: '20px' }}>AI-assisted development</h2>
-                                        <p style={{ fontSize: '14px', lineHeight: 1.5 }}>
-                                            MCP Servers, Claude AI workflows, agent-driven coding — building internal tools with Claude Agent SDK and custom MCP integrations.
-                                        </p>
-                                    </li>
-                                    <li>
-                                        <h2 style={{ fontSize: '20px' }}>System Design & Tech Interviews</h2>
-                                        <p style={{ fontSize: '14px', lineHeight: 1.5 }}>
-                                            Preparing for senior full-stack interviews — distributed systems, scalability patterns, deeper React internals.
                                         </p>
                                     </li>
                                 </ul>
