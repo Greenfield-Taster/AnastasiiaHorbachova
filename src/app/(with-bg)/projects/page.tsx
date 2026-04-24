@@ -6,12 +6,6 @@ import 'aos/dist/aos.css';
 import Link from 'next/link';
 import { projects } from '@/app/data/projects';
 
-function chunk<T>(arr: T[], size: number): T[][] {
-    const out: T[][] = [];
-    for (let i = 0; i < arr.length; i += size) out.push(arr.slice(i, i + size));
-    return out;
-}
-
 const ProjectsPage: React.FC = () => {
     useEffect(() => {
         AOS.init({ duration: 1500, once: true });
@@ -64,35 +58,37 @@ const ProjectsPage: React.FC = () => {
                                 <img src="/images/star-2.png" alt="" /> More Work <img src="/images/star-2.png" alt="Star" />
                             </h2>
 
-                            {chunk(rest, 2).map((pair, rowIdx) => (
-                                <div key={rowIdx} className="d-flex align-items-start gap-24">
-                                    {pair.map((project) => (
-                                        <div key={project.id} data-aos="zoom-in" className="flex-1">
-                                            <div className="project-item shadow-box">
-                                                <Link className="overlay-link" href={`/work-details/${project.id}`}></Link>
-                                                <img src="/images/bg1.png" alt="" className="bg-img" />
-                                                <div className="project-img">
-                                                    <img
-                                                        src={project.image}
-                                                        style={{ width: '350px', height: '300px', objectFit: 'cover' }}
-                                                        alt={project.title}
-                                                    />
+                            <div className="d-flex flex-wrap align-items-start gap-24">
+                                {rest.map((project) => (
+                                    <div
+                                        key={project.id}
+                                        data-aos="zoom-in"
+                                        style={{ flex: '0 1 calc(50% - 12px)', maxWidth: 'calc(50% - 12px)' }}
+                                    >
+                                        <div className="project-item shadow-box">
+                                            <Link className="overlay-link" href={`/work-details/${project.id}`}></Link>
+                                            <img src="/images/bg1.png" alt="" className="bg-img" />
+                                            <div className="project-img">
+                                                <img
+                                                    src={project.image}
+                                                    style={{ width: '350px', height: '300px', objectFit: 'cover' }}
+                                                    alt={project.title}
+                                                />
+                                            </div>
+                                            <div className="d-flex align-items-center justify-content-between">
+                                                <div className="project-info">
+                                                    <p>{project.category}</p>
+                                                    <h2>{project.title}</h2>
+                                                    <p style={{ fontSize: '14px' }}>{project.description}</p>
                                                 </div>
-                                                <div className="d-flex align-items-center justify-content-between">
-                                                    <div className="project-info">
-                                                        <p>{project.category}</p>
-                                                        <h2>{project.title}</h2>
-                                                        <p style={{ fontSize: '14px' }}>{project.description}</p>
-                                                    </div>
-                                                    <Link href={`/work-details/${project.id}`} className="project-btn">
-                                                        <img src="/images/icon.svg" alt="" />
-                                                    </Link>
-                                                </div>
+                                                <Link href={`/work-details/${project.id}`} className="project-btn">
+                                                    <img src="/images/icon.svg" alt="" />
+                                                </Link>
                                             </div>
                                         </div>
-                                    ))}
-                                </div>
-                            ))}
+                                    </div>
+                                ))}
+                            </div>
                         </div>
                     </div>
                 </div>
