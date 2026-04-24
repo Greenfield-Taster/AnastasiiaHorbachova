@@ -24,14 +24,14 @@ export default function HomeClient() {
                 <Link className="overlay-link" href="/about"></Link>
                 <img src="/images/bg1.png" alt="BG" className="bg-img" />
                 <div className="img-box">
-                  <img src="/images/LOGO/pavlopic.png" alt="About Me" />
+                  <img src="/images/LOGO/anastasiia.png" alt="Anastasiia Horbachova" />
                 </div>
                 <div className="infos">
-                  <h1>Pavlo Bondarenko</h1>
+                  <h1>Anastasiia Horbachova</h1>
                   <p className="text-lg">
-                    <i style={{ fontSize: '0.95rem' }}>Product @ Xe.com</i>
+                    <i style={{ fontSize: '0.95rem' }}>Full Stack Developer</i>
                   </p>
-                  <Link href="#" className="about-btn">
+                  <Link href="/about" className="about-btn">
                     <img src="/images/icon.svg" alt="Button" />
                   </Link>
                 </div>
