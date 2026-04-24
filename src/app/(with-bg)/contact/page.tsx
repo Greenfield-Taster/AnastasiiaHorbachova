@@ -57,7 +57,7 @@ const ContactPage: React.FC = () => {
                                 <h3 data-aos="fade-up">Social Info</h3>
                                 <ul className="social-links d-flex align-center" data-aos="zoom-in">
                                     <li><a className="shadow-box" href="https://www.linkedin.com/in/anastasiia-horbachova/" target="_blank" rel="noopener noreferrer"><i className="iconoir-linkedin"></i></a></li>
-                                    <li><a className="shadow-box" href="https://github.com/GreenFields-taster" target="_blank" rel="noopener noreferrer"><i className="iconoir-github"></i></a></li>
+                                    <li><a className="shadow-box" href="https://github.com/Greenfield-Taster" target="_blank" rel="noopener noreferrer"><i className="iconoir-github"></i></a></li>
                                     <li><a className="shadow-box" href="https://t.me/+380681813776" target="_blank" rel="noopener noreferrer"><i className="iconoir-send-mail"></i></a></li>
                                 </ul>
 

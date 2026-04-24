@@ -105,7 +105,7 @@ const HomePage: React.FC = () => {
                 <div className="blog-service-profile-wrap d-flex gap-24">
                   <div data-aos="zoom-in">
                     <div className="about-blog-box info-box shadow-box h-full">
-                      <Link target="_blank" rel="noopener noreferrer" href="https://github.com/GreenFields-taster"
+                      <Link target="_blank" rel="noopener noreferrer" href="https://github.com/Greenfield-Taster"
                             className="overlay-link"></Link>
                       <img src="/images/bg1.png" alt="" className="bg-img" />
                       <div style={{ padding: '24px', textAlign: 'center' }}>
@@ -117,7 +117,7 @@ const HomePage: React.FC = () => {
                           <h2>GitHub</h2>
                         </div>
 
-                        <Link href="https://github.com/GreenFields-taster" target="_blank" rel="noopener noreferrer" className="about-btn">
+                        <Link href="https://github.com/Greenfield-Taster" target="_blank" rel="noopener noreferrer" className="about-btn">
                           <img src="/images/icon.svg" alt="" />
                         </Link>
 
@@ -142,7 +142,7 @@ const HomePage: React.FC = () => {
                               href="https://www.linkedin.com/in/anastasiia-horbachova/">
                           <i className="iconoir-linkedin"></i>
                         </Link>
-                        <Link target="_blank" rel="noopener noreferrer" href="https://github.com/GreenFields-taster">
+                        <Link target="_blank" rel="noopener noreferrer" href="https://github.com/Greenfield-Taster">
                           <i className="iconoir-github"></i>
                         </Link>
                         <Link target="_blank" rel="noopener noreferrer" href="https://t.me/+380681813776">

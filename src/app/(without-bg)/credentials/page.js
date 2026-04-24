@@ -36,7 +36,7 @@ const CredentialsPage = () => {
 
                                 <ul className="social-links d-flex justify-content-center">
                                     <li><Link href="https://www.linkedin.com/in/anastasiia-horbachova/" target="_blank" rel="noopener noreferrer"><i className="iconoir-linkedin"></i></Link></li>
-                                    <li><Link href="https://github.com/GreenFields-taster" target="_blank" rel="noopener noreferrer"><i className="iconoir-github"></i></Link></li>
+                                    <li><Link href="https://github.com/Greenfield-Taster" target="_blank" rel="noopener noreferrer"><i className="iconoir-github"></i></Link></li>
                                     <li><Link href="https://t.me/+380681813776" target="_blank" rel="noopener noreferrer"><i className="iconoir-send-mail"></i></Link></li>
                                 </ul>
 

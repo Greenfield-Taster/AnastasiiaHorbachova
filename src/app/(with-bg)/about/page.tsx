@@ -219,7 +219,7 @@ const AboutPage: React.FC = () => {
                                                 <i className="iconoir-linkedin"></i>
                                             </Link>
                                             <Link target="_blank" rel="noopener noreferrer"
-                                                href="https://github.com/GreenFields-taster">
+                                                href="https://github.com/Greenfield-Taster">
                                                 <i className="iconoir-github"></i>
                                             </Link>
                                             <Link target="_blank" rel="noopener noreferrer"

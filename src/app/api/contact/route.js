@@ -298,7 +298,7 @@ export async function POST(request) {
                                    style="display: inline-block; background: linear-gradient(135deg, #0077b5 0%, #005885 100%); color: #ffffff; padding: 14px 32px; border-radius: 8px; text-decoration: none; font-weight: 500; font-size: 15px; margin-right: 12px; box-shadow: 0 2px 8px rgba(0, 119, 181, 0.2);">
                                     💼 Connect on LinkedIn
                                 </a>
-                                <a href="https://github.com/GreenFields-taster" 
+                                <a href="https://github.com/Greenfield-Taster" 
                                    style="display: inline-block; background: linear-gradient(135deg, #24292e 0%, #0d1117 100%); color: #ffffff; padding: 14px 32px; border-radius: 8px; text-decoration: none; font-weight: 500; font-size: 15px; box-shadow: 0 2px 8px rgba(36, 41, 46, 0.2);">
                                     🐙 View GitHub
                                 </a>
@@ -336,7 +336,7 @@ export async function POST(request) {
                 
                 Let's connect:
                 LinkedIn: https://www.linkedin.com/in/anastasiia-horbachova/
-                GitHub: https://github.com/GreenFields-taster
+                GitHub: https://github.com/Greenfield-Taster
                 
                 Best regards,
                 Anastasiia Horbachova

@@ -14,7 +14,7 @@ export const ROUTES = {
 // External Links
 export const EXTERNAL_LINKS = {
   LINKEDIN: 'https://www.linkedin.com/in/anastasiia-horbachova/',
-  GITHUB: 'https://github.com/GreenFields-taster',
+  GITHUB: 'https://github.com/Greenfield-Taster',
   TELEGRAM: 'https://t.me/+380681813776',
 } as const;
 

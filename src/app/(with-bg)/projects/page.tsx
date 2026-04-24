@@ -11,9 +11,35 @@ const ProjectsPage: React.FC = () => {
         AOS.init({ duration: 1500, once: true });
     }, []);
 
-    // Match Pavlo's layout: first 3 stacked in narrow left column, remaining in 2-per-row grid on right.
-    const featured = projects.slice(0, 3);
-    const rest = projects.slice(3);
+    // Two equal columns, 3 stacked each — adjacent-row alignment for all 6 projects.
+    const leftColumn = projects.slice(0, 3);
+    const rightColumn = projects.slice(3);
+
+    const renderCard = (project: typeof projects[0]) => (
+        <div key={project.id} data-aos="zoom-in">
+            <div className="project-item shadow-box">
+                <Link className="overlay-link" href={`/work-details/${project.id}`}></Link>
+                <img src="/images/bg1.png" alt="" className="bg-img" />
+                <div className="project-img">
+                    <img
+                        src={project.image}
+                        style={{ width: '350px', height: '300px', objectFit: 'cover' }}
+                        alt={project.title}
+                    />
+                </div>
+                <div className="d-flex align-items-center justify-content-between">
+                    <div className="project-info">
+                        <p>{project.category}</p>
+                        <h2>{project.title}</h2>
+                        <p style={{ fontSize: '14px' }}>{project.description}</p>
+                    </div>
+                    <Link href={`/work-details/${project.id}`} className="project-btn">
+                        <img src="/images/icon.svg" alt="" />
+                    </Link>
+                </div>
+            </div>
+        </div>
+    );
 
     return (
         <>
@@ -23,72 +49,11 @@ const ProjectsPage: React.FC = () => {
                         <img src="/images/star-2.png" alt="" /> All Projects <img src="/images/star-2.png" alt="Star" />
                     </h1>
                     <div className="row">
-                        {/* Featured column */}
-                        <div className="col-md-4">
-                            {featured.map((project) => (
-                                <div key={project.id} data-aos="zoom-in">
-                                    <div className="project-item shadow-box">
-                                        <Link className="overlay-link" href={`/work-details/${project.id}`}></Link>
-                                        <img src="/images/bg1.png" alt="" className="bg-img" />
-                                        <div className="project-img">
-                                            <img
-                                                src={project.image}
-                                                style={{ width: '350px', height: '300px', objectFit: 'cover' }}
-                                                alt={project.title}
-                                            />
-                                        </div>
-                                        <div className="d-flex align-items-center justify-content-between">
-                                            <div className="project-info">
-                                                <p>{project.category}</p>
-                                                <h2>{project.title}</h2>
-                                                <p style={{ fontSize: '14px' }}>{project.description}</p>
-                                            </div>
-                                            <Link href={`/work-details/${project.id}`} className="project-btn">
-                                                <img src="/images/icon.svg" alt="" />
-                                            </Link>
-                                        </div>
-                                    </div>
-                                </div>
-                            ))}
+                        <div className="col-md-6">
+                            {leftColumn.map(renderCard)}
                         </div>
-
-                        {/* Rest column (2-per-row grid) */}
-                        <div className="col-md-8">
-                            <h2 className="section-heading" data-aos="fade-up">
-                                <img src="/images/star-2.png" alt="" /> More Work <img src="/images/star-2.png" alt="Star" />
-                            </h2>
-
-                            <div className="d-flex flex-wrap align-items-start gap-24">
-                                {rest.map((project) => (
-                                    <div
-                                        key={project.id}
-                                        data-aos="zoom-in"
-                                        style={{ flex: '0 1 calc(50% - 12px)', maxWidth: 'calc(50% - 12px)' }}
-                                    >
-                                        <div className="project-item shadow-box">
-                                            <Link className="overlay-link" href={`/work-details/${project.id}`}></Link>
-                                            <img src="/images/bg1.png" alt="" className="bg-img" />
-                                            <div className="project-img">
-                                                <img
-                                                    src={project.image}
-                                                    style={{ width: '350px', height: '300px', objectFit: 'cover' }}
-                                                    alt={project.title}
-                                                />
-                                            </div>
-                                            <div className="d-flex align-items-center justify-content-between">
-                                                <div className="project-info">
-                                                    <p>{project.category}</p>
-                                                    <h2>{project.title}</h2>
-                                                    <p style={{ fontSize: '14px' }}>{project.description}</p>
-                                                </div>
-                                                <Link href={`/work-details/${project.id}`} className="project-btn">
-                                                    <img src="/images/icon.svg" alt="" />
-                                                </Link>
-                                            </div>
-                                        </div>
-                                    </div>
-                                ))}
-                            </div>
+                        <div className="col-md-6">
+                            {rightColumn.map(renderCard)}
                         </div>
                     </div>
                 </div>

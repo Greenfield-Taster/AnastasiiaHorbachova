@@ -37,7 +37,7 @@ export default function JsonLd() {
         },
       ],
       sameAs: [
-        'https://github.com/GreenFields-taster',
+        'https://github.com/Greenfield-Taster',
         'https://www.linkedin.com/in/anastasiia-horbachova/',
         'https://t.me/+380681813776',
       ],
