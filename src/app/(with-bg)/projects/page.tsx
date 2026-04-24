@@ -12,16 +12,26 @@ function chunk<T>(arr: T[], size: number): T[][] {
     return out;
 }
 
+function byId(id: string): ProjectData {
+    const p = projects.find((x) => x.id === id);
+    if (!p) throw new Error(`Project not found: ${id}`);
+    return p;
+}
+
 const ProjectsPage: React.FC = () => {
     useEffect(() => {
         AOS.init({ duration: 1500, once: true });
     }, []);
 
-    // Mirror Pavlo's exact layout:
-    //   col-md-4: 3 stacked featured cards
-    //   col-md-8: heading + rows of 2 flex-1 cards
-    const featured = projects.slice(0, 3);
-    const rest = projects.slice(3);
+    // Layout mirrors Pavlo's col-md-4 + col-md-8, with explicit arrangement so
+    // BusTour (left) + BioSafe (right) land in the same row as the user requested.
+    const leftColumn: ProjectData[] = [byId('bc-fischer'), byId('just-sleep')];
+    const rightColumn: ProjectData[] = [
+        byId('td-capital-market'),
+        byId('cryptobit'),
+        byId('bustour'),
+        byId('biosafe'),
+    ];
 
     const renderCard = (project: ProjectData) => (
         <div className="project-item shadow-box">
@@ -55,30 +65,28 @@ const ProjectsPage: React.FC = () => {
                         <img src="/images/star-2.png" alt="" /> All Projects <img src="/images/star-2.png" alt="Star" />
                     </h1>
                     <div className="row">
-                        {/* Left narrow col: 3 stacked */}
+                        {/* Left narrow col: 2 stacked featured */}
                         <div className="col-md-4">
-                            {featured.map((project) => (
+                            {leftColumn.map((project) => (
                                 <div key={project.id} data-aos="zoom-in">
                                     {renderCard(project)}
                                 </div>
                             ))}
                         </div>
 
-                        {/* Right wider col: heading + rows of 2 flex-1 cards */}
+                        {/* Right wider col: heading + 2x2 grid */}
                         <div className="col-md-8">
                             <h2 className="section-heading" data-aos="fade-up">
                                 <img src="/images/star-2.png" alt="" /> All Projects <img src="/images/star-2.png" alt="Star" />
                             </h2>
 
-                            {chunk(rest, 2).map((pair, rowIdx) => (
+                            {chunk(rightColumn, 2).map((pair, rowIdx) => (
                                 <div key={rowIdx} className="d-flex align-items-start gap-24">
                                     {pair.map((project) => (
                                         <div key={project.id} data-aos="zoom-in" className="flex-1">
                                             {renderCard(project)}
                                         </div>
                                     ))}
-                                    {/* If this row has only 1 card, add an invisible flex-1 spacer so the lone card stays at ~50% width */}
-                                    {pair.length === 1 && <div className="flex-1" aria-hidden="true" />}
                                 </div>
                             ))}
                         </div>
