@@ -1,6 +1,3 @@
-// Project Data
-// Centralized project information. Add/edit/remove projects here.
-
 export interface ProjectData {
   id: string;
   title: string;
@@ -8,13 +5,13 @@ export interface ProjectData {
   category: string;
   description: string;
   image: string;
-  link: string;          // live URL or '#' if private/NDA
+  link: string;
   liveAvailable: boolean;
   technologies: string[];
   featured: boolean;
-  year: string;          // e.g., "2026" or "2024-2025"
+  year: string;
   role: string;
-  achievements: string[]; // bulleted key wins — used on work-details page
+  achievements: string[];
 }
 
 export const projects: ProjectData[] = [

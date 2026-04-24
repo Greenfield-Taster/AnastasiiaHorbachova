@@ -22,9 +22,6 @@ const ProjectsPage: React.FC = () => {
         AOS.init({ duration: 1500, once: true });
     }, []);
 
-    // Left col: 2 stacked (Just Sleep + BC Fischer).
-    // Right col: 2x2 grid — row 1 Cryptobit + BioSafe (completes the "featured trio" with Just Sleep),
-    //            row 2 BusTour + TD Capital Market.
     const leftColumn: ProjectData[] = [byId('just-sleep'), byId('bc-fischer')];
     const rightColumn: ProjectData[] = [
         byId('cryptobit'),
@@ -61,7 +58,6 @@ const ProjectsPage: React.FC = () => {
                         <img src="/images/star-2.png" alt="" /> All Projects <img src="/images/star-2.png" alt="Star" />
                     </h1>
                     <div className="row">
-                        {/* Left narrow col: 2 stacked featured */}
                         <div className="col-md-4">
                             {leftColumn.map((project) => (
                                 <div key={project.id} data-aos="zoom-in">
@@ -70,7 +66,6 @@ const ProjectsPage: React.FC = () => {
                             ))}
                         </div>
 
-                        {/* Right wider col: heading + 2x2 grid */}
                         <div className="col-md-8">
                             <h2 className="section-heading" data-aos="fade-up">
                                 <img src="/images/star-2.png" alt="" /> All Projects <img src="/images/star-2.png" alt="Star" />
@@ -83,7 +78,6 @@ const ProjectsPage: React.FC = () => {
                                             {renderCard(project)}
                                         </div>
                                     ))}
-                                    {/* Invisible flex-1 spacer so an orphan card stays at ~50% width */}
                                     {pair.length === 1 && <div className="flex-1" aria-hidden="true" />}
                                 </div>
                             ))}

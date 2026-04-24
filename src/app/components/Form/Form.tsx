@@ -142,8 +142,7 @@ const Form: React.FC = () => {
                 <img src="/images/bg1.png" alt="BG" className="bg-img" />
                 <img src="/images/icon3.png" alt="Icon" />
                 <h1>
-                    Let's get in <span>touch.</span> 
-                    {/* got you - who uses email form in 2025? - add me on linked in  */}
+                    Let&apos;s get in <span>touch.</span>
                 </h1>
                 <form method="POST" ref={formRef}>
                     <div

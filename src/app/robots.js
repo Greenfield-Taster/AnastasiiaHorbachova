@@ -5,6 +5,5 @@ export default function robots() {
       allow: '/',
       disallow: ['/api/'],
     },
-    sitemap: 'https://anastasiiahorbachova.com/sitemap.xml',
   };
 }

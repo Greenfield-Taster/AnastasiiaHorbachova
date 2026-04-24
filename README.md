@@ -1,10 +1,10 @@
 # AnastasiiaHorbachova.com
 
-Personal portfolio of Anastasiia Horbachova — Full Stack Developer based in Kyiv, Ukraine.
+Personal portfolio of Anastasiia Horbachova — Full Stack Developer from Kyiv, Ukraine.
 
 ## Tech Stack
 
-Next.js 15 · React 19 · TypeScript · Bootstrap 5 · Tailwind CSS · AOS · Three.js · Resend
+Next.js 15 · React 19 · TypeScript · Bootstrap 5 · AOS · Three.js · Resend
 
 ## Development
 
@@ -13,15 +13,23 @@ npm install
 npm run dev
 ```
 
-Opens on `http://localhost:8080`.
+Opens on http://localhost:8081.
 
-## Credits
+## Scripts
 
-This portfolio is based on the open-source design and structure of
-[PavloBondarenko.net](https://pavlobondarenko.net) by
-[Pavlo Bondarenko (@OfficialCodeVoyage)](https://github.com/OfficialCodeVoyage).
-Content, data, photos, and copy are original to Anastasiia Horbachova.
+- `npm run dev` — start dev server
+- `npm run build` — production build
+- `npm run start` — start production server
+- `npm run lint` — run ESLint
+- `npm test` — run Jest unit tests
+- `npm run test:e2e` — run Playwright end-to-end tests
 
-## Deployment
+## Environment
 
-Deployed via [Vercel](https://vercel.com). See `docs/superpowers/specs/` for design decisions.
+Contact form uses [Resend](https://resend.com) for transactional email. Set the following environment variables before running:
+
+```
+RESEND_API_KEY=re_xxxxxxxxxxxx
+RESEND_FROM_EMAIL=noreply@yourdomain.com
+RESEND_TO_EMAIL=horbachova.site@gmail.com
+```

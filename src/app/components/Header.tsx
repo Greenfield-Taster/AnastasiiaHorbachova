@@ -4,47 +4,30 @@ import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { useState, useEffect } from 'react';
 
-// Raleway Dots loaded via Google Fonts CDN in root layout <head>; CSS font-family in globals.css resolves to it.
-
 const Header: React.FC = () => {
-    const pathname = usePathname(); // Current path
+    const pathname = usePathname();
     const [menuActive, setMenuActive] = useState<boolean>(false);
 
-    // Close the mobile menu whenever the route changes
     useEffect(() => {
-        // Whenever pathname updates (i.e., a new route is pushed), close the menu
         setMenuActive(false);
     }, [pathname]);
 
-    // Prevent body from scrolling while the mobile menu is open
     useEffect(() => {
-        if (menuActive) {
-            document.body.style.overflow = 'hidden';
-        } else {
-            document.body.style.overflow = '';
-        }
+        document.body.style.overflow = menuActive ? 'hidden' : '';
     }, [menuActive]);
 
-    // Close menu on escape key press
     useEffect(() => {
         const handleEscKey = (e: KeyboardEvent) => {
             if (e.key === 'Escape' && menuActive) {
                 setMenuActive(false);
             }
         };
-
         window.addEventListener('keydown', handleEscKey);
-        return () => {
-            window.removeEventListener('keydown', handleEscKey);
-        };
+        return () => window.removeEventListener('keydown', handleEscKey);
     }, [menuActive]);
 
     const getActiveClass = (path: string): string => (pathname === path ? 'active' : '');
-
-    const handleToggleMenu = (): void => {
-        setMenuActive(!menuActive);
-    };
-
+    const handleToggleMenu = (): void => setMenuActive(!menuActive);
     const handleKeyDown = (e: React.KeyboardEvent<HTMLDivElement>): void => {
         if (e.key === 'Enter' || e.key === ' ') {
             e.preventDefault();
@@ -57,66 +40,33 @@ const Header: React.FC = () => {
             <header className="header-area">
                 <div className="container">
                     <div className="gx-row d-flex align-items-center justify-content-between">
-                        <Link
-                            href="/"
-                            className="logo"
-                            title="Anastasiia Horbachova - Product Manager & Developer"
-                            aria-label="Anastasiia Horbachova homepage"
-                        >
+                        <Link href="/" className="logo" aria-label="Anastasiia Horbachova homepage">
                             <span className="logo-text">Hello World!</span>
                         </Link>
 
                         <nav className={`navbar ${menuActive ? 'active' : ''}`} aria-label="Main navigation">
                             <ul className="menu">
                                 <li className={getActiveClass('/')}>
-                                    <Link
-                                        href="/"
-                                        onClick={handleToggleMenu}
-                                        title="Go to homepage - Anastasiia Horbachova Portfolio"
-                                        aria-label="Homepage"
-                                    >
-                                        Home
-                                    </Link>
+                                    <Link href="/" onClick={handleToggleMenu} aria-label="Homepage">Home</Link>
                                 </li>
                                 <li className={getActiveClass('/about')}>
-                                    <Link
-                                        href="/about"
-                                        onClick={handleToggleMenu}
-                                        title="Learn about Anastasiia Horbachova - Experience, Education & Skills"
-                                        aria-label="About page"
-                                    >
-                                        About
-                                    </Link>
+                                    <Link href="/about" onClick={handleToggleMenu} aria-label="About page">About</Link>
                                 </li>
                                 <li className={getActiveClass('/projects')}>
-                                    <Link
-                                        href="/projects"
-                                        onClick={handleToggleMenu}
-                                        title="View Anastasiia's portfolio - Full-stack projects in E-commerce, Fintech & Construction"
-                                        aria-label="Projects portfolio"
-                                    >
-                                        My Projects
-                                    </Link>
+                                    <Link href="/projects" onClick={handleToggleMenu} aria-label="Projects portfolio">My Projects</Link>
                                 </li>
                                 <li className={getActiveClass('/contact')}>
-                                    <Link
-                                        href="/contact"
-                                        onClick={handleToggleMenu}
-                                        title="Contact Anastasiia Horbachova - Get in touch for opportunities"
-                                        aria-label="Contact page"
-                                    >
-                                        Contact
-                                    </Link>
+                                    <Link href="/contact" onClick={handleToggleMenu} aria-label="Contact page">Contact</Link>
                                 </li>
                             </ul>
                         </nav>
 
-                        <Link 
-                            href="https://www.linkedin.com/in/anastasiia-horbachova/" 
+                        <Link
+                            href="https://www.linkedin.com/in/anastasiia-horbachova/"
                             target="_blank"
                             rel="noopener noreferrer"
                             className="linkedin-btn-glass"
-                            aria-label="My LinkedIn"
+                            aria-label="LinkedIn"
                         >
                             <i className="iconoir-linkedin"></i>
                             <span>Let&apos;s Connect!</span>
