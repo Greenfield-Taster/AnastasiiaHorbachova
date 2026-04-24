@@ -22,13 +22,15 @@ const ProjectsPage: React.FC = () => {
         AOS.init({ duration: 1500, once: true });
     }, []);
 
-    // First visual row (top of each column) = the 3 main projects:
-    //   Just Sleep (left top) + Cryptobit + BioSafe (right top pair).
-    const leftColumn: ProjectData[] = [byId('just-sleep'), byId('bc-fischer'), byId('td-capital-market')];
+    // Left col: 2 stacked (Just Sleep + BC Fischer).
+    // Right col: 2x2 grid — row 1 Cryptobit + BioSafe (completes the "featured trio" with Just Sleep),
+    //            row 2 BusTour + TD Capital Market.
+    const leftColumn: ProjectData[] = [byId('just-sleep'), byId('bc-fischer')];
     const rightColumn: ProjectData[] = [
         byId('cryptobit'),
         byId('biosafe'),
         byId('bustour'),
+        byId('td-capital-market'),
     ];
 
     const renderCard = (project: ProjectData) => (
