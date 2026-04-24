@@ -1,25 +1,24 @@
 // Application Constants
-// This file contains all hardcoded values used throughout the application
+// Centralized hardcoded values — edit here, propagates everywhere.
 
 // Internal Routes
+// Note: BLOG/BLOG_DETAILS kept until Phase 11 deletes the routes (avoid mid-plan build breaks).
 export const ROUTES = {
   HOME: '/',
   ABOUT: '/about',
   PROJECTS: '/projects',
   CONTACT: '/contact',
-  BLOG: '/blog',
   CREDENTIALS: '/credentials',
   WORK_DETAILS: '/work-details',
-  BLOG_DETAILS: '/blog-details',
+  BLOG: '/blog',                // removed in Phase 11
+  BLOG_DETAILS: '/blog-details', // removed in Phase 11
 } as const;
 
 // External Links
 export const EXTERNAL_LINKS = {
-  LINKEDIN: 'https://www.linkedin.com/in/mrbondarenko/',
-  GITHUB: 'https://github.com/OfficialCodeVoyage',
-  YOUTUBE: 'https://www.youtube.com/@OfficialCodeVoyage',
-  INSTAGRAM: 'https://www.instagram.com/pasha.369.bond/',
-  XE_COM: 'https://www.xe.com',
+  LINKEDIN: 'https://www.linkedin.com/in/anastasiia-horbachova/',
+  GITHUB: 'https://github.com/GreenFields-taster',
+  TELEGRAM: 'https://t.me/+380681813776',
 } as const;
 
 // API Endpoints
@@ -36,37 +35,46 @@ export const ANIMATION_CONFIG = {
 
 // Personal Information
 export const PERSONAL_INFO = {
-  NAME: 'Pavlo Bondarenko',
-  TITLE: 'Product @ Xe.com',
-  EMAIL: 'bondarenkopavloua@yahoo.com',
-  LOCATION: 'United States',
-  YEARS_EXPERIENCE: 4,
-  TOTAL_PROJECTS: 76,
-  RESUME_URL: '/Pavlo_Bondarenko_Resume.pdf',
+  NAME: 'Anastasiia Horbachova',
+  TITLE: 'Full Stack Developer',
+  EMAIL: 'horbachova.site@gmail.com',
+  PHONE: '+380 68 181 37 76',
+  LOCATION: 'Kyiv, Ukraine',
+  YEARS_EXPERIENCE: 3,
+  RESUME_URL: '/Anastasiia_Horbachova_Full_Stack_Developer.pdf',
 } as const;
 
 // Site Metadata
 export const SITE_METADATA = {
-  TITLE: 'Pavlo Bondarenko - Product & AI',
-  DESCRIPTION: 'Personal website of Pavlo Bondarenko - Full-stack developer & tech enthusiast. Explore my projects, skills, and professional journey.',
-  URL: 'https://pavlobondarenko.net',
-  KEYWORDS: ['Pavlo Bondarenko', 'full-stack developer', 'software engineer', 'web development', 'portfolio', 'projects'],
+  TITLE: 'Anastasiia Horbachova - Full Stack Developer',
+  DESCRIPTION: 'Personal portfolio of Anastasiia Horbachova — Full Stack Developer specializing in React, TypeScript, Node.js, and PostgreSQL. Based in Kyiv, Ukraine.',
+  URL: 'https://anastasiiahorbachova.com',
+  KEYWORDS: [
+    'Anastasiia Horbachova',
+    'Full Stack Developer',
+    'React Developer',
+    'TypeScript',
+    'Node.js',
+    'Next.js',
+    'PostgreSQL',
+    'MedusaJS',
+    'Portfolio',
+    'Kyiv',
+    'Ukraine',
+  ],
 } as const;
 
 // Image Paths
 export const IMAGES = {
-  LOGO: '/images/LOGO/pavlopic3.png',
-  SIGNATURE: '/images/pbsignature.png',
+  LOGO: '/images/LOGO/anastasiia.png',
   BACKGROUND: '/images/bg1.png',
-  MY_WORKS: '/images/1my-works.png',
   ICON: '/images/icon.svg',
   ICON2: '/images/icon2.png',
   ICON3: '/images/icon3.png',
   STAR: '/images/star1.svg',
-  YOUTUBE_THUMBNAIL: '/images/yt1.png',
 } as const;
 
-// Three.js Configuration
+// Three.js Configuration (unchanged from reference)
 export const THREE_CONFIG = {
   MAGIC_EFFECT_PARTICLES: 1000,
   BACKGROUND_COLS: 300,
@@ -74,10 +82,10 @@ export const THREE_CONFIG = {
   PARTICLE_SIZE: 2,
 } as const;
 
-// Form Configuration
+// Form Configuration (unchanged from reference)
 export const FORM_CONFIG = {
   RATE_LIMIT_REQUESTS: 3,
-  RATE_LIMIT_WINDOW: 60, // seconds
+  RATE_LIMIT_WINDOW: 60,
   MAX_MESSAGE_LENGTH: 1000,
   MAX_SUBJECT_LENGTH: 100,
   MAX_NAME_LENGTH: 50,
@@ -87,8 +95,7 @@ export const FORM_CONFIG = {
 export const SOCIAL_LINKS = [
   { name: 'LinkedIn', url: EXTERNAL_LINKS.LINKEDIN, icon: 'iconoir-linkedin' },
   { name: 'GitHub', url: EXTERNAL_LINKS.GITHUB, icon: 'iconoir-github' },
-  { name: 'Instagram', url: EXTERNAL_LINKS.INSTAGRAM, icon: 'iconoir-instagram' },
-  { name: 'YouTube', url: EXTERNAL_LINKS.YOUTUBE, icon: 'iconoir-youtube' },
+  { name: 'Telegram', url: EXTERNAL_LINKS.TELEGRAM, icon: 'iconoir-telegram' },
 ] as const;
 
 // Navigation Items

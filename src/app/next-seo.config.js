@@ -2,26 +2,24 @@
 // The DefaultSeo component will use these settings as a base
 
 export default {
-  titleTemplate: '%s | Pavlo Bondarenko',
-  defaultTitle: 'Pavlo Bondarenko - Full-Stack Developer',
-  description: 'Personal website of Pavlo Bondarenko - Full-stack developer & tech enthusiast. Explore my projects, skills, and professional journey.',
+  titleTemplate: '%s | Anastasiia Horbachova',
+  defaultTitle: 'Anastasiia Horbachova - Full Stack Developer',
+  description: 'Personal portfolio of Anastasiia Horbachova — Full Stack Developer specializing in React, TypeScript, Node.js, and PostgreSQL. Based in Kyiv, Ukraine.',
   openGraph: {
     type: 'website',
     locale: 'en_US',
-    url: 'https://pavlobondarenko.net',
-    siteName: 'Pavlo Bondarenko',
+    url: 'https://anastasiiahorbachova.com',
+    siteName: 'Anastasiia Horbachova',
     images: [
       {
-        url: 'https://pavlobondarenko.net/api/og',
+        url: 'https://anastasiiahorbachova.com/api/og',
         width: 1200,
         height: 630,
-        alt: 'Pavlo Bondarenko',
+        alt: 'Anastasiia Horbachova',
       },
     ],
   },
   twitter: {
-    handle: '@pavlobondarenko',
-    site: '@pavlobondarenko',
     cardType: 'summary_large_image',
   },
   additionalLinkTags: [
@@ -30,4 +28,4 @@ export default {
       href: '/favicon.ico',
     },
   ],
-}; 
+};

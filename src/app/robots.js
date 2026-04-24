@@ -3,14 +3,8 @@ export default function robots() {
     rules: {
       userAgent: '*',
       allow: '/',
-      disallow: [
-        '/blog',
-        '/blog-details',
-        '/credentials',
-        '/work-details',
-        '/credentials/admin'
-      ],
+      disallow: ['/api/'],
     },
-    sitemap: 'https://pavlobondarenko.net/sitemap.xml',
-  }
-} 
+    sitemap: 'https://anastasiiahorbachova.com/sitemap.xml',
+  };
+}

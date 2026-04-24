@@ -18,28 +18,28 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-    title: "Pavlo Bondarenko - Product & AI",
-    description: "Personal website of Pavlo Bondarenko - Full-stack developer & tech enthusiast. Explore my projects, skills, and professional journey.",
-    keywords: ["Pavlo Bondarenko", "full-stack developer", "software engineer", "web development", "portfolio", "projects"],
-    authors: [{ name: "Pavlo Bondarenko" }],
+    title: "Anastasiia Horbachova - Full Stack Developer",
+    description: "Personal portfolio of Anastasiia Horbachova — Full Stack Developer specializing in React, TypeScript, Node.js, and PostgreSQL. Based in Kyiv, Ukraine.",
+    keywords: ["Anastasiia Horbachova", "full-stack developer", "React developer", "TypeScript", "Node.js", "portfolio", "Kyiv"],
+    authors: [{ name: "Anastasiia Horbachova" }],
     robots: "index, follow",
     openGraph: {
         type: "website",
         locale: "en_US",
-        url: "https://pavlobondarenko.net",
-        title: "Pavlo Bondarenko - Hello World!",
-        description: "Personal website of Pavlo Bondarenko - Full-stack developer & tech enthusiast. Explore my projects, skills, and professional journey.",
-        siteName: "Pavlo Bondarenko",
+        url: "https://anastasiiahorbachova.com",
+        title: "Anastasiia Horbachova - Hello World!",
+        description: "Personal portfolio of Anastasiia Horbachova — Full Stack Developer.",
+        siteName: "Anastasiia Horbachova",
     },
     twitter: {
         card: "summary_large_image",
-        title: "Pavlo Bondarenko - Hello World!",
-        description: "Personal website of Pavlo Bondarenko - Full-stack developer & tech enthusiast. Explore my projects, skills, and professional journey.",
+        title: "Anastasiia Horbachova - Hello World!",
+        description: "Personal portfolio of Anastasiia Horbachova — Full Stack Developer.",
     },
     icons: {
         icon: '/favicon.ico',
     },
-    metadataBase: new URL("https://pavlobondarenko.net"),
+    metadataBase: new URL("https://anastasiiahorbachova.com"),
 };
 
 export default function RootLayout({
@@ -55,7 +55,7 @@ export default function RootLayout({
           <meta name="mobile-web-app-capable" content="yes" />
           <meta name="apple-mobile-web-app-capable" content="yes" />
           <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
-          <meta name="apple-mobile-web-app-title" content="Pavlo Bondarenko" />
+          <meta name="apple-mobile-web-app-title" content="Anastasiia Horbachova" />
 
           {/* Theme Color for Mobile Browsers */}
           <meta name="theme-color" content="#0F0F0F" />
@@ -75,12 +75,10 @@ export default function RootLayout({
           <link rel="dns-prefetch" href="https://cdn.jsdelivr.net" />
 
           {/* DNS prefetch for external domains to speed up connections */}
-          <link rel="dns-prefetch" href="https://devpost.com" />
           <link rel="dns-prefetch" href="https://www.linkedin.com" />
           <link rel="dns-prefetch" href="https://github.com" />
-          <link rel="dns-prefetch" href="https://www.instagram.com" />
-          <link rel="dns-prefetch" href="https://www.youtube.com" />
-          <link rel="dns-prefetch" href="https://www.xe.com" />
+          <link rel="dns-prefetch" href="https://t.me" />
+          <link rel="dns-prefetch" href="https://www.npmjs.com" />
 
           {/* Icon stylesheet - load asynchronously for better performance */}
           <link
@@ -89,7 +87,7 @@ export default function RootLayout({
           />
 
           {/* FontAwesome removed - using Iconoir icons instead */}
-          <link rel="canonical" href="https://pavlobondarenko.net" />
+          <link rel="canonical" href="https://anastasiiahorbachova.com" />
           <meta name="google-site-verification" content="your-verification-code" />
 
           {/* Performance optimizations */}

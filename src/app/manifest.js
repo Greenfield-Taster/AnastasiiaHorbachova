@@ -1,12 +1,12 @@
 export default function manifest() {
   return {
-    name: 'Pavlo Bondarenko - Full-Stack Developer',
-    short_name: 'Pavlo Bondarenko',
-    description: 'Personal website of Pavlo Bondarenko - Full-stack developer & tech enthusiast.',
+    name: 'Anastasiia Horbachova - Full Stack Developer',
+    short_name: 'A. Horbachova',
+    description: 'Portfolio of Anastasiia Horbachova — Full Stack Developer based in Kyiv, Ukraine.',
     start_url: '/',
     display: 'standalone',
-    background_color: '#FFFFFF',
-    theme_color: '#111111',
+    background_color: '#0F0F0F',
+    theme_color: '#5B78F6',
     icons: [
       {
         src: '/favicon.ico',
@@ -25,4 +25,4 @@ export default function manifest() {
       },
     ],
   };
-} 
+}
