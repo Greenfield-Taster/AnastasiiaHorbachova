@@ -129,7 +129,7 @@ const AboutPage: React.FC = () => {
                                         <li>
                                             <p className="date">NPM</p>
                                             <h2>
-                                                <a href="https://www.npmjs.com/package/launchkit-shop" target="_blank" rel="noopener noreferrer">
+                                                <a href="https://www.npmjs.com/package/@greenfield-taster/launchkit-shop" target="_blank" rel="noopener noreferrer">
                                                     LaunchKit-Shop
                                                 </a>
                                             </h2>
@@ -140,7 +140,7 @@ const AboutPage: React.FC = () => {
                                         <li>
                                             <p className="date">NPM</p>
                                             <h2>
-                                                <a href="https://www.npmjs.com/package/launchkit-landing" target="_blank" rel="noopener noreferrer">
+                                                <a href="https://www.npmjs.com/package/@greenfield-taster/launchkit-landing" target="_blank" rel="noopener noreferrer">
                                                     LaunchKit-Landing
                                                 </a>
                                             </h2>
