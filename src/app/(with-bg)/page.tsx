@@ -61,7 +61,7 @@ const HomePage: React.FC = () => {
                       <div className="about-crenditials-box info-box shadow-box h-full">
                         <Link className="overlay-link" href="/about"></Link>
                         <Image src="/images/bg1.png" alt="" className="bg-img" fill style={{ objectFit: 'cover' }} />
-                        <Image src="/images/LOGO/aboutme_anastasiia.png" alt="About Me" width={400} height={200} style={{ width: '100%', height: 'auto' }} loading="lazy" />
+                        <Image src="/images/icon2.png" alt="" width={120} height={120} style={{ width: 'auto', height: 'auto', maxHeight: '140px', display: 'block', margin: '0 auto' }} loading="lazy" />
                         <div className="d-flex align-items-center justify-content-between">
                           <div className="infos">
                             <h4>Credentials</h4>

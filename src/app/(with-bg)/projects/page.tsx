@@ -17,8 +17,9 @@ const ProjectsPage: React.FC = () => {
         AOS.init({ duration: 1500, once: true });
     }, []);
 
-    const featured = projects.filter((p) => p.featured);
-    const rest = projects.filter((p) => !p.featured);
+    // Match Pavlo's layout: first 3 stacked in narrow left column, remaining in 2-per-row grid on right.
+    const featured = projects.slice(0, 3);
+    const rest = projects.slice(3);
 
     return (
         <>
