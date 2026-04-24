@@ -119,53 +119,57 @@ const AboutPage: React.FC = () => {
                                 </ul>
                             </div>
                         </div>
-                        <div className="col-md-6" data-aos="zoom-in">
-                            <div className="about-edc-exp about-education shadow-box">
-                                <img src="/images/bg1.png" alt="" className="bg-img" />
-                                <h3>EDUCATION</h3>
+                        <div className="col-md-6">
+                            <div data-aos="zoom-in" style={{ marginBottom: '24px' }}>
+                                <div className="about-edc-exp about-open-source shadow-box">
+                                    <img src="/images/bg1.png" alt="" className="bg-img" />
+                                    <h3>OPEN SOURCE</h3>
 
-                                <ul>
-                                    <li>
-                                        <p className="date">2024 - 2027</p>
-                                        <h2>B.Sc. Software Engineering</h2>
-                                        <p className="type">National University «Zaporizhzhia Polytechnic»</p>
-                                    </li>
-                                    <li>
-                                        <p className="date">2020 - 2024</p>
-                                        <h2>Junior Bachelor, Software Engineering</h2>
-                                        <p className="type">Zaporizhzhia Electrotechnical Professional College (GPA 95/100)</p>
-                                    </li>
-                                </ul>
+                                    <ul>
+                                        <li>
+                                            <p className="date">NPM</p>
+                                            <h2>
+                                                <a href="https://www.npmjs.com/package/launchkit-shop" target="_blank" rel="noopener noreferrer">
+                                                    LaunchKit-Shop
+                                                </a>
+                                            </h2>
+                                            <p className="type">
+                                                CLI scaffolder generating a full e-commerce React 19 app with 170+ SCSS design tokens auto-computed from a single hex color.
+                                            </p>
+                                        </li>
+                                        <li>
+                                            <p className="date">NPM</p>
+                                            <h2>
+                                                <a href="https://www.npmjs.com/package/launchkit-landing" target="_blank" rel="noopener noreferrer">
+                                                    LaunchKit-Landing
+                                                </a>
+                                            </h2>
+                                            <p className="type">
+                                                CLI generator for one-page landings with dark/light themes, i18n (UK/EN), Framer Motion animations, glassmorphism UI.
+                                            </p>
+                                        </li>
+                                    </ul>
+                                </div>
                             </div>
-                        </div>
-                    </div>
 
-                    <div className="row mt-24">
-                        <div className="col-md-12" data-aos="zoom-in">
-                            <div className="about-open-source shadow-box" style={{ padding: '32px', position: 'relative' }}>
-                                <h3 style={{ marginBottom: '16px' }}>OPEN SOURCE</h3>
-                                <ul style={{ listStyle: 'none', padding: 0 }}>
-                                    <li style={{ marginBottom: '24px' }}>
-                                        <h2 style={{ fontSize: '20px' }}>
-                                            <a href="https://www.npmjs.com/package/launchkit-shop" target="_blank" rel="noopener noreferrer" style={{ color: '#98D2E6' }}>
-                                                LaunchKit-Shop
-                                            </a>
-                                        </h2>
-                                        <p style={{ fontSize: '14px', lineHeight: 1.5 }}>
-                                            CLI scaffolder generating a full e-commerce React 19 app (auth, cart, checkout) with 170+ SCSS design tokens auto-computed from a single hex color. Published as npm package.
-                                        </p>
-                                    </li>
-                                    <li>
-                                        <h2 style={{ fontSize: '20px' }}>
-                                            <a href="https://www.npmjs.com/package/launchkit-landing" target="_blank" rel="noopener noreferrer" style={{ color: '#98D2E6' }}>
-                                                LaunchKit-Landing
-                                            </a>
-                                        </h2>
-                                        <p style={{ fontSize: '14px', lineHeight: 1.5 }}>
-                                            CLI generator for one-page landings with dark/light themes, i18n (UK/EN), Framer Motion animations, and glassmorphism UI. Published as npm package.
-                                        </p>
-                                    </li>
-                                </ul>
+                            <div data-aos="zoom-in">
+                                <div className="about-edc-exp about-education shadow-box">
+                                    <img src="/images/bg1.png" alt="" className="bg-img" />
+                                    <h3>EDUCATION</h3>
+
+                                    <ul>
+                                        <li>
+                                            <p className="date">2024 - 2027</p>
+                                            <h2>B.Sc. Software Engineering</h2>
+                                            <p className="type">National University «Zaporizhzhia Polytechnic»</p>
+                                        </li>
+                                        <li>
+                                            <p className="date">2020 - 2024</p>
+                                            <h2>Junior Bachelor, Software Engineering</h2>
+                                            <p className="type">Zaporizhzhia Electrotechnical Professional College (GPA 95/100)</p>
+                                        </li>
+                                    </ul>
+                                </div>
                             </div>
                         </div>
                     </div>
