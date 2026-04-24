@@ -3,7 +3,6 @@ import '../../components/Background/bg_style.css';
 import { useEffect } from 'react';
 import AOS from 'aos';
 import 'aos/dist/aos.css';
-import Link from 'next/link';
 import { projects, type ProjectData } from '@/app/data/projects';
 
 function chunk<T>(arr: T[], size: number): T[][] {
@@ -35,7 +34,6 @@ const ProjectsPage: React.FC = () => {
 
     const renderCard = (project: ProjectData) => (
         <div className="project-item shadow-box">
-            <Link className="overlay-link" href={`/work-details/${project.id}`}></Link>
             <img src="/images/bg1.png" alt="" className="bg-img" />
             <div className="project-img">
                 <img
@@ -50,9 +48,6 @@ const ProjectsPage: React.FC = () => {
                     <h2>{project.title}</h2>
                     <p style={{ fontSize: '14px' }}>{project.description}</p>
                 </div>
-                <Link href={`/work-details/${project.id}`} className="project-btn">
-                    <img src="/images/icon.svg" alt="" />
-                </Link>
             </div>
         </div>
     );
