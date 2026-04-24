@@ -3,13 +3,8 @@
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { useState, useEffect } from 'react';
-import { Raleway_Dots } from 'next/font/google';
 
-const ralewayDots = Raleway_Dots({
-    weight: '400',
-    subsets: ['latin'],
-    display: 'swap',
-});
+// Raleway Dots loaded via Google Fonts CDN in root layout <head>; CSS font-family in globals.css resolves to it.
 
 const Header: React.FC = () => {
     const pathname = usePathname(); // Current path
@@ -68,7 +63,7 @@ const Header: React.FC = () => {
                             title="Anastasiia Horbachova - Product Manager & Developer"
                             aria-label="Anastasiia Horbachova homepage"
                         >
-                            <span className={`logo-text ${ralewayDots.className}`}>Hello World!</span>
+                            <span className="logo-text">Hello World!</span>
                         </Link>
 
                         <nav className={`navbar ${menuActive ? 'active' : ''}`} aria-label="Main navigation">

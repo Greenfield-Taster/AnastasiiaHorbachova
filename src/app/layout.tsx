@@ -1,14 +1,10 @@
 import type { Metadata } from 'next';
-import { Inter } from "next/font/google";
 import 'bootstrap/dist/css/bootstrap.min.css';
 import "./globals.css";
 import { SpeedInsights } from "@vercel/speed-insights/next"
 import JsonLd from './components/JsonLd';
 
-const inter = Inter({
-    subsets: ["latin"],
-    display: "swap",
-});
+// Inter and Raleway Dots loaded via Google Fonts CDN in <head>; globals.css references them by literal family name.
 
 export const metadata: Metadata = {
     title: "Anastasiia Horbachova - Full Stack Developer",
@@ -79,6 +75,14 @@ export default function RootLayout({
             href="https://cdn.jsdelivr.net/gh/iconoir-icons/iconoir@main/css/iconoir.css"
           />
 
+          {/* Google Fonts — Raleway Dots for logo, Inter for body */}
+          <link rel="preconnect" href="https://fonts.googleapis.com" />
+          <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="" />
+          <link
+            rel="stylesheet"
+            href="https://fonts.googleapis.com/css2?family=Raleway+Dots&family=Inter:wght@400;500;600;700&display=swap"
+          />
+
           {/* FontAwesome removed - using Iconoir icons instead */}
           <link rel="canonical" href="https://anastasiiahorbachova.com" />
           <meta name="google-site-verification" content="your-verification-code" />
@@ -86,7 +90,7 @@ export default function RootLayout({
           {/* Performance optimizations */}
           <meta httpEquiv="x-dns-prefetch-control" content="on" />
         </head>
-        <body className={inter.className}>
+        <body>
           {children}
           <SpeedInsights />
           <JsonLd />
