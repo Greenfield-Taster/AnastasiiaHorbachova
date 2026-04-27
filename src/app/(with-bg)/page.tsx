@@ -1,9 +1,44 @@
 'use client';
+import { Fragment } from 'react';
 import '../components/Background/bg_style.css';
 import '../globals.css';
 import Image from 'next/image';
 import Link from 'next/link';
 import MagicEffect from '@/app/components/MagicEffect/MagicEffect';
+
+type Skill = { name: string; logo?: string };
+
+const skills: Skill[] = [
+  { name: 'REACT 19', logo: '/images/react.png' },
+  { name: 'TYPESCRIPT', logo: '/images/typescript.png' },
+  { name: 'NEXT.JS' },
+  { name: 'NODE.JS', logo: '/images/nodejs.png' },
+  { name: 'EXPRESS' },
+  { name: 'POSTGRESQL', logo: '/images/postgresql.png' },
+  { name: 'MONGODB', logo: '/images/mongodb.png' },
+  { name: 'MEDUSAJS', logo: '/images/medusajs.png' },
+  { name: 'VUE.JS', logo: '/images/vuejs.png' },
+  { name: 'TAILWIND', logo: '/images/tailwind.png' },
+  { name: 'REDUX TOOLKIT', logo: '/images/redux.png' },
+  { name: 'FRAMER MOTION' },
+  { name: 'DOCKER', logo: '/images/docker.png' },
+  { name: 'AZURE', logo: '/images/azure.png' },
+  { name: 'GIT', logo: '/images/Git_icon.png' },
+  { name: 'GITHUB ACTIONS' },
+];
+
+const renderSkillRow = (keyPrefix: string) =>
+  skills.map((skill, i) => (
+    <Fragment key={`${keyPrefix}-${i}`}>
+      {skill.logo && (
+        <>
+          <Image src={skill.logo} height={17} width={17} alt={skill.name} loading="lazy" style={{ display: 'inline-block' }} />{' '}
+        </>
+      )}
+      <b>{skill.name}</b>{' '}
+      <Image src="/images/star1.svg" height={17} width={17} alt="" loading="lazy" style={{ display: 'inline-block' }} />{' '}
+    </Fragment>
+  ));
 
 const HomePage: React.FC = () => {
   return (
@@ -35,22 +70,9 @@ const HomePage: React.FC = () => {
                 <div className="about-credentials-wrap">
                   <div data-aos="zoom-in">
                     <div className="banner shadow-box">
-                      <div className="marquee">
+                      <div className="marquee" aria-hidden="true">
                         <div>
-                          <span>
-                            <b>REACT 19</b> <Image src="/images/star1.svg" height={17} width={17} alt="" loading="lazy" style={{ display: 'inline-block' }} />
-                            <b>TYPESCRIPT</b> <Image src="/images/star1.svg" height={17} width={17} alt="" loading="lazy" style={{ display: 'inline-block' }} />
-                            <b>NODE.JS</b> <Image src="/images/star1.svg" height={17} width={17} alt="" loading="lazy" style={{ display: 'inline-block' }} />
-                            <b>POSTGRESQL</b> <Image src="/images/star1.svg" height={17} width={17} alt="" loading="lazy" style={{ display: 'inline-block' }} />
-                            <b>NEXT.JS</b> <Image src="/images/star1.svg" height={17} width={17} alt="" loading="lazy" style={{ display: 'inline-block' }} />
-                            <b>MEDUSAJS</b> <Image src="/images/star1.svg" height={17} width={17} alt="" loading="lazy" style={{ display: 'inline-block' }} />
-                            <b>VUE.JS</b> <Image src="/images/star1.svg" height={17} width={17} alt="" loading="lazy" style={{ display: 'inline-block' }} />
-                            <Image src="/images/python-logo-only.png" height={17} width={17} alt="Python" loading="lazy" style={{ display: 'inline-block' }} /> <b>PYTHON</b> <Image src="/images/star1.svg" height={17} width={17} alt="" loading="lazy" style={{ display: 'inline-block' }} />
-                            <Image src="/images/Git_icon.png" height={17} width={17} alt="GIT" loading="lazy" style={{ display: 'inline-block' }} /> <b>GIT</b> <Image src="/images/star1.svg" height={17} width={17} alt="" loading="lazy" style={{ display: 'inline-block' }} />
-                            <Image src="/images/azure.png" height={17} width={17} alt="Azure" loading="lazy" style={{ display: 'inline-block' }} /> <b>AZURE</b> <Image src="/images/star1.svg" height={17} width={17} alt="" loading="lazy" style={{ display: 'inline-block' }} />
-                            <b>DOCKER</b> <Image src="/images/star1.svg" height={17} width={17} alt="" loading="lazy" style={{ display: 'inline-block' }} />
-                            <b>TAILWIND</b> <Image src="/images/star1.svg" height={17} width={17} alt="" loading="lazy" style={{ display: 'inline-block' }} />
-                          </span>
+                          <span>{[renderSkillRow('a'), renderSkillRow('b')]}</span>
                         </div>
                       </div>
                     </div>
