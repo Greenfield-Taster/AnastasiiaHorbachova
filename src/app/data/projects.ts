@@ -5,8 +5,6 @@ export interface ProjectData {
   category: string;
   description: string;
   image: string;
-  link: string;
-  liveAvailable: boolean;
   technologies: string[];
   featured: boolean;
   year: string;
@@ -22,8 +20,6 @@ export const projects: ProjectData[] = [
     category: 'Corporate Website',
     description: 'Bilingual corporate website (UK/EN) architected from scratch, with custom i18n, scroll animations, and portfolio grid.',
     image: '/images/project-bc-fischer.png',
-    link: '#',
-    liveAvailable: false,
     technologies: ['React', 'TypeScript', 'Framer Motion', 'GitHub Actions', 'localStorage i18n'],
     featured: true,
     year: '2026',
@@ -43,8 +39,6 @@ export const projects: ProjectData[] = [
     category: 'Full-Stack E-commerce',
     description: 'Full-stack e-commerce on React 19 + MedusaJS v2 + PostgreSQL with payment, delivery, and auth integrations.',
     image: '/images/project-just-sleep.png',
-    link: '#',
-    liveAvailable: false,
     technologies: ['React 19', 'MedusaJS v2', 'PostgreSQL', 'WayForPay', 'TurboSMS', 'Google OAuth 2.0', 'Resend', 'Zod'],
     featured: true,
     year: '2025-2026',
@@ -65,8 +59,6 @@ export const projects: ProjectData[] = [
     category: 'Full-Stack Website',
     description: 'Full-stack website for medical lab consulting with reCAPTCHA-protected contact form and platform-aware Google Maps integration.',
     image: '/images/project-biosafe.png',
-    link: '#',
-    liveAvailable: false,
     technologies: ['React', 'TypeScript', 'Node.js', 'Express', 'Google reCAPTCHA v3', 'EmailJS', 'Google Maps'],
     featured: true,
     year: '2025',
@@ -87,8 +79,6 @@ export const projects: ProjectData[] = [
     category: 'Frontend / Bilingual Website',
     description: 'Bilingual (EN/UK) construction company website with heavy image optimization and scroll-reveal animations.',
     image: '/images/project-td-capital-market.png',
-    link: '#',
-    liveAvailable: false,
     technologies: ['React', 'TypeScript', 'i18next', 'IntersectionObserver', 'WebP', 'GitHub Actions'],
     featured: false,
     year: '2025',
@@ -109,8 +99,6 @@ export const projects: ProjectData[] = [
     category: 'Full-Stack Fintech',
     description: 'Crypto exchange platform with real-time chat, price tracking, admin analytics, and bilingual UI.',
     image: '/images/project-cryptobit.png',
-    link: '#',
-    liveAvailable: false,
     technologies: ['React', 'TypeScript', 'Redux Toolkit', 'Microsoft SignalR', 'Recharts', 'Docker', 'Azure Static Web Apps', 'i18next'],
     featured: true,
     year: '2024-2025',
@@ -131,8 +119,6 @@ export const projects: ProjectData[] = [
     category: 'Frontend Redesign',
     description: 'Contributed to a legacy-platform frontend redesign as part of an agile team — auth flow, legacy refactor, unit tests.',
     image: '/images/project-bustour.png',
-    link: '#',
-    liveAvailable: false,
     technologies: ['Vue.js', 'Vee-Validate', 'async/await refactor', 'JWT', 'Unit tests'],
     featured: false,
     year: '2023-2024',
