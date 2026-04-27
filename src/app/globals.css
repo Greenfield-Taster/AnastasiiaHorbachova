@@ -953,8 +953,8 @@ ol {
 }
 .about-area .about-details .about-details-inner img {
   position: absolute;
-  left: 30px;
-  top: 0;
+  right: 30px;
+  top: 30px;
 }
 .about-area .about-details .about-details-inner h1 {
   color: #ffffff;

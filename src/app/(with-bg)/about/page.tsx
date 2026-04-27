@@ -34,7 +34,7 @@ const AboutPage: React.FC = () => {
                             </h2>
                             <div className="about-details-inner shadow-box">
                                 <img src="/images/icon2.png" alt="" />
-                                <h1 style={{ marginTop: '-35px' }}><span>Anastasiia Horbachova</span></h1>
+                                <h1><span>Anastasiia Horbachova</span></h1>
                                 <p>
                                     3+ years building full-stack React / TypeScript / Node.js / PostgreSQL web apps.
                                     Delivered 5+ projects end-to-end, from requirements gathering with product owners to
