@@ -2486,13 +2486,8 @@ ol {
   }
 }
 
-/* SEO Fix: Make H2 section headings look identical to H1s */
+/* SEO Fix: Make H2 section headings look identical to H1s
+   (only properties not already in .section-heading; avoids overriding responsive font-size) */
 h2.section-heading {
-  color: #ffffff;
-  font-size: 74px;
   font-weight: 600;
-}
-
-h2.section-heading img {
-  display: block;
 }
