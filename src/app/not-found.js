@@ -79,8 +79,7 @@ export default function NotFoundPage() {
     return (
         <>
             <Head>
-                <title>404 - Soon</title>
-                <link rel="icon" href="/favicon.ico" type="image/x-icon" />
+                <title>404 — Page not found</title>
                 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@700&display=swap" rel="stylesheet" />
             </Head>
             <main className={styles.container_not_found}>
@@ -89,7 +88,7 @@ export default function NotFoundPage() {
                 </p>
                 <div ref={bolaRef} className={styles.bola}></div>
                 <p className={styles.mini}>
-                    I am working on it) <i>P.B.</i>
+                    Page not found
                 </p>
                 <p className={styles.mini2}>
                     Go Back to the{' '}
