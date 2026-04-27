@@ -3,7 +3,6 @@ export const ROUTES = {
   ABOUT: '/about',
   PROJECTS: '/projects',
   CONTACT: '/contact',
-  CREDENTIALS: '/credentials',
 } as const;
 
 export const EXTERNAL_LINKS = {

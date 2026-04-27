@@ -1,5 +1,5 @@
 export default function sitemap() {
-  const routes = ['', '/about', '/projects', '/contact', '/credentials'];
+  const routes = ['', '/about', '/projects', '/contact'];
   return routes.map((route) => ({
     url: route,
     lastModified: new Date(),
