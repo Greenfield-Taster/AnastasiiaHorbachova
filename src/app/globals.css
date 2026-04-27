@@ -1576,7 +1576,7 @@ ol {
   }
 }
 
-@media (max-width: 767px) {
+@media (max-width: 991px) {
   .header-area {
     padding: 20px 0;
   }
@@ -2283,9 +2283,9 @@ ol {
 }
 
 /* Mobile header - aligned logo and burger menu */
-@media (max-width: 767px) {
+@media (max-width: 991px) {
   .linkedin-btn-glass {
-    display: none !important; /* Hide LinkedIn button on mobile */
+    display: none !important; /* Hide LinkedIn button on mobile/tablet */
   }
 
   .header-area .gx-row {
