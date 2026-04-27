@@ -350,7 +350,10 @@ class CreateParticles {
 
   render(): void {
     if (!this.particles || !this.geometryCopy || !this.planeArea) return;
-    
+    // Guard: container collapsed (mobile/hidden parent) leaves camera.aspect NaN/Infinity,
+    // which makes plane geometry positions NaN and crashes intersectObject's bounding sphere.
+    if (!Number.isFinite(this.camera.aspect)) return;
+
     const time = ((0.001 * performance.now()) % 12) / 12;
     const zigzagTime = (1 + Math.sin(time * 2 * Math.PI)) / 6;
 
