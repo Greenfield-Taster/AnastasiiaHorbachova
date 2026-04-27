@@ -30,7 +30,6 @@ export const metadata: Metadata = {
     title: 'Anastasiia Horbachova — Full Stack Developer',
     description: 'Full Stack Developer from Kyiv. React, TypeScript, Node.js, PostgreSQL.',
   },
-  icons: { icon: '/favicon.ico' },
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
