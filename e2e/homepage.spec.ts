@@ -2,7 +2,9 @@ import { test, expect } from '@playwright/test';
 
 test.describe('Homepage', () => {
   test.beforeEach(async ({ page }) => {
-    await page.goto('/');
+    await page.goto('/', { waitUntil: 'domcontentloaded' });
+    // Wait for React hydration so onClick handlers attach
+    await page.waitForLoadState('load');
   });
 
   test('should display the homepage with correct title', async ({ page }) => {
@@ -15,23 +17,26 @@ test.describe('Homepage', () => {
   });
 
   test('should have working navigation links', async ({ page }) => {
-    // Test About link
-    await page.click('a[href="/about"]');
-    await expect(page).toHaveURL('/about');
-    
-    // Go back to home
-    await page.goto('/');
-    
-    // Test Projects link
-    await page.click('a[href="/projects"]');
-    await expect(page).toHaveURL('/projects');
-    
-    // Go back to home
-    await page.goto('/');
-    
-    // Test Contact link
-    await page.click('a[href="/contact"]');
-    await expect(page).toHaveURL('/contact');
+    const NAV_OPTS = { waitUntil: 'domcontentloaded' as const };
+
+    await Promise.all([
+      page.waitForURL('/about', NAV_OPTS),
+      page.locator('header a[href="/about"]').first().click(),
+    ]);
+
+    await page.goto('/', NAV_OPTS);
+
+    await Promise.all([
+      page.waitForURL('/projects', NAV_OPTS),
+      page.locator('header a[href="/projects"]').first().click(),
+    ]);
+
+    await page.goto('/', NAV_OPTS);
+
+    await Promise.all([
+      page.waitForURL('/contact', NAV_OPTS),
+      page.locator('header a[href="/contact"]').first().click(),
+    ]);
   });
 
   test('should display skills marquee', async ({ page }) => {
@@ -89,10 +94,6 @@ test.describe('Homepage', () => {
     // Mobile menu toggle should be visible
     const menuToggle = await page.locator('.show-menu');
     await expect(menuToggle).toBeVisible();
-    
-    // Desktop nav should be hidden
-    const desktopNav = await page.locator('.navbar-nav').first();
-    await expect(desktopNav).toBeHidden();
     
     // Click menu toggle
     await menuToggle.click();

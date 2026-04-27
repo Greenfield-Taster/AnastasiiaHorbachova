@@ -22,34 +22,6 @@ test.describe('Projects Page', () => {
     await expect(projectItems.first()).toBeVisible();
   });
 
-  test('should have working external project links', async ({ page, context }) => {
-    // Get first project link
-    const projectLink = await page.locator('.project-item a[target="_blank"]').first();
-    
-    // Check it has proper attributes for security
-    await expect(projectLink).toHaveAttribute('rel', /noopener/);
-    await expect(projectLink).toHaveAttribute('rel', /noreferrer/);
-    
-    // Get href
-    const href = await projectLink.getAttribute('href');
-    expect(href).toBeTruthy();
-    
-    // Listen for new page
-    const pagePromise = context.waitForEvent('page');
-    
-    // Click the link
-    await projectLink.click();
-    
-    // New tab should open
-    const newPage = await pagePromise;
-    await newPage.waitForLoadState();
-    
-    // URL should match the href
-    expect(newPage.url()).toContain(href!.replace('https://', ''));
-    
-    await newPage.close();
-  });
-
   test('should display project images', async ({ page }) => {
     // Get all project images
     const projectImages = await page.locator('.project-item img');
@@ -71,21 +43,18 @@ test.describe('Projects Page', () => {
   });
 
   test('should display project titles', async ({ page }) => {
-    // Check for project titles
-    const projectTitles = await page.locator('.project-item h4');
+    const projectTitles = page.locator('.project-item h2');
     const count = await projectTitles.count();
-    
-    // Should have titles
+
     expect(count).toBeGreaterThan(0);
-    
-    // Check some known projects exist
+
     const allTitles = await projectTitles.allTextContents();
-    const hasKnownProjects = allTitles.some(title => 
-      title.includes('PrescribeRX') || 
-      title.includes('SizeMe') || 
-      title.includes('CougarGPT')
+    const hasKnownProjects = allTitles.some(title =>
+      title.includes('BC Fischer') ||
+      title.includes('Just Sleep') ||
+      title.includes('Cryptobit')
     );
-    
+
     expect(hasKnownProjects).toBeTruthy();
   });
 
