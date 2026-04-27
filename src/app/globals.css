@@ -2072,12 +2072,11 @@ ol {
   /* Removed .flex-1 display:none - was hiding projects on mobile */
 }
 
-@media (max-width: 800px) {
-  .about-services-box,
-  .info-box,
-  .shadow-box,
-  .h-full {
-    /* Your CSS rules go here */
+/* Hide MagicEffect card on mobile — its #magic canvas is display:none below 900px,
+   leaving an empty bg-img band */
+@media (max-width: 900px) {
+  .blog-service-profile-wrap > div:has(.about-services-box) {
+    display: none !important;
   }
 }
 
