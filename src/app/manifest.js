@@ -2,7 +2,7 @@ export default function manifest() {
   return {
     name: 'Anastasiia Horbachova — Full Stack Developer',
     short_name: 'A. Horbachova',
-    description: 'Portfolio of Anastasiia Horbachova — Full Stack Developer from Kyiv, Ukraine.',
+    description: 'Portfolio of Anastasiia Horbachova — Full Stack Developer based in Ludwigshafen am Rhein, Germany.',
     start_url: '/',
     display: 'standalone',
     background_color: '#0F0F0F',

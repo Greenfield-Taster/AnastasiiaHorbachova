@@ -5,7 +5,7 @@ import JsonLd from './components/JsonLd';
 
 export const metadata: Metadata = {
   title: 'Anastasiia Horbachova — Full Stack Developer',
-  description: 'Portfolio of Anastasiia Horbachova — Full Stack Developer from Kyiv, Ukraine. React, TypeScript, Node.js, PostgreSQL. Building e-commerce, fintech, and corporate web apps.',
+  description: 'Portfolio of Anastasiia Horbachova — Full Stack Developer based in Ludwigshafen am Rhein, Germany. React, TypeScript, Node.js, PostgreSQL. Building e-commerce, fintech, and corporate web apps.',
   keywords: [
     'Anastasiia Horbachova',
     'Full Stack Developer',
@@ -14,7 +14,8 @@ export const metadata: Metadata = {
     'Node.js',
     'Next.js',
     'Portfolio',
-    'Kyiv',
+    'Germany',
+    'Ludwigshafen',
   ],
   authors: [{ name: 'Anastasiia Horbachova' }],
   robots: 'index, follow',
@@ -23,12 +24,12 @@ export const metadata: Metadata = {
     locale: 'en_US',
     siteName: 'Anastasiia Horbachova',
     title: 'Anastasiia Horbachova — Full Stack Developer',
-    description: 'Full Stack Developer from Kyiv. React, TypeScript, Node.js, PostgreSQL.',
+    description: 'Full Stack Developer based in Ludwigshafen am Rhein, Germany. React, TypeScript, Node.js, PostgreSQL.',
   },
   twitter: {
     card: 'summary_large_image',
     title: 'Anastasiia Horbachova — Full Stack Developer',
-    description: 'Full Stack Developer from Kyiv. React, TypeScript, Node.js, PostgreSQL.',
+    description: 'Full Stack Developer based in Ludwigshafen am Rhein, Germany. React, TypeScript, Node.js, PostgreSQL.',
   },
 };
 

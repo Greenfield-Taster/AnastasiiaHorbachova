@@ -87,27 +87,27 @@ const AboutPage: React.FC = () => {
 
                                 <ul>
                                     <li>
-                                        <p className="date">03/2026 - Present</p>
+                                        <p className="date">07/2026 - 09/2026</p>
                                         <h2>Frontend Developer</h2>
-                                        <p className="type">BC Fischer — Investment & Construction Company</p>
+                                        <p className="type">Kryla Nadii — Education &amp; Rehabilitation Centre</p>
                                     </li>
                                     <li>
-                                        <p className="date">10/2025 - 02/2026</p>
+                                        <p className="date">09/2025 - 07/2026</p>
                                         <h2>Full-Stack Developer</h2>
                                         <p className="type">Just Sleep — E-commerce Platform</p>
                                     </li>
                                     <li>
-                                        <p className="date">08/2025 - 10/2025</p>
+                                        <p className="date">07/2025 - 10/2025</p>
                                         <h2>Full-Stack Developer</h2>
-                                        <p className="type">BioSafe — Medical & Veterinary Lab Consulting</p>
+                                        <p className="type">BioSafe — Medical &amp; Veterinary Lab Consulting</p>
                                     </li>
                                     <li>
-                                        <p className="date">05/2025 - 08/2025</p>
+                                        <p className="date">04/2025 - 07/2025</p>
                                         <h2>Frontend Developer</h2>
                                         <p className="type">TD Capital Market — Construction Company</p>
                                     </li>
                                     <li>
-                                        <p className="date">11/2024 - 05/2025</p>
+                                        <p className="date">01/2025 - 07/2025</p>
                                         <h2>Full-Stack Developer</h2>
                                         <p className="type">Cryptobit — Cryptocurrency Exchange Platform</p>
                                     </li>
@@ -223,7 +223,7 @@ const AboutPage: React.FC = () => {
 
                                 <div data-aos="zoom-in" className="h-full">
                                     <div className="about-crenditials-box info-box shadow-box">
-                                        <Link className="overlay-link" href="/Anastasiia_Horbachova_Full_Stack_Developer.pdf" target="_blank" rel="noopener noreferrer"></Link>
+                                        <Link className="overlay-link" href="/Anastasiia_Horbachova_FullStack.pdf" target="_blank" rel="noopener noreferrer"></Link>
                                         <img src="/images/bg1.png" alt="" className="bg-img" />
                                         <img src="/images/resume.png" style={{ height: '124px' }} alt="Resume preview icon" />
                                         <div className="d-flex align-items-center justify-content-between">
@@ -232,7 +232,7 @@ const AboutPage: React.FC = () => {
                                                 <h2>Updated Resume</h2>
                                             </div>
 
-                                            <a href="/Anastasiia_Horbachova_Full_Stack_Developer.pdf" target="_blank" rel="noopener noreferrer" className="about-btn">
+                                            <a href="/Anastasiia_Horbachova_FullStack.pdf" target="_blank" rel="noopener noreferrer" className="about-btn">
                                                 <img src="/images/icon.svg" alt="" />
                                             </a>
 

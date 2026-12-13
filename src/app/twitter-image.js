@@ -51,7 +51,7 @@ export default async function Image() {
             textAlign: 'center',
           }}
         >
-          Full Stack Developer · Kyiv, Ukraine
+          Full Stack Developer · Ludwigshafen am Rhein, Germany
         </div>
       </div>
     ),

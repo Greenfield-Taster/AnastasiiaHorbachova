@@ -12,18 +12,18 @@ export const metadata: Metadata = {
     default: 'Anastasiia Horbachova — Full Stack Developer',
     template: '%s | Anastasiia Horbachova',
   },
-  description: 'Full Stack Developer from Kyiv, Ukraine. 3+ years building React / TypeScript / Node.js / PostgreSQL web apps. E-commerce, fintech, and corporate projects.',
+  description: 'Full Stack Developer based in Ludwigshafen am Rhein, Germany. 3+ years building React / TypeScript / Node.js / PostgreSQL web apps. E-commerce, fintech, and corporate projects.',
   openGraph: {
     type: 'profile',
     locale: 'en_US',
     siteName: 'Anastasiia Horbachova',
     title: 'Anastasiia Horbachova — Full Stack Developer',
-    description: 'Full Stack Developer from Kyiv. React, TypeScript, Node.js, PostgreSQL.',
+    description: 'Full Stack Developer based in Ludwigshafen am Rhein, Germany. React, TypeScript, Node.js, PostgreSQL.',
   },
   twitter: {
     card: 'summary_large_image',
     title: 'Anastasiia Horbachova — Full Stack Developer',
-    description: 'Full Stack Developer from Kyiv. React, TypeScript, Node.js, PostgreSQL.',
+    description: 'Full Stack Developer based in Ludwigshafen am Rhein, Germany. React, TypeScript, Node.js, PostgreSQL.',
   },
   robots: {
     index: true,

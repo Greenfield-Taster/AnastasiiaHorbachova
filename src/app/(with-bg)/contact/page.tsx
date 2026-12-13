@@ -31,7 +31,7 @@ const ContactPage: React.FC = () => {
                                         </div>
                                         <div className="right">
                                             <span>Based in</span>
-                                            <h4>Kyiv, Ukraine</h4>
+                                            <h4>Ludwigshafen am Rhein, Germany</h4>
                                         </div>
                                     </li>
                                     <li className="d-flex align-items-center" data-aos="zoom-in">

@@ -9,8 +9,9 @@ export default function JsonLd() {
       jobTitle: 'Full Stack Developer',
       address: {
         '@type': 'PostalAddress',
-        addressLocality: 'Kyiv',
-        addressCountry: 'UA',
+        addressLocality: 'Ludwigshafen am Rhein',
+        addressRegion: 'Rhineland-Palatinate',
+        addressCountry: 'DE',
       },
       alumniOf: [
         {
@@ -44,7 +45,7 @@ export default function JsonLd() {
       '@context': 'https://schema.org',
       '@type': 'WebSite',
       name: 'Anastasiia Horbachova Portfolio',
-      description: 'Portfolio of Anastasiia Horbachova — Full Stack Developer from Kyiv, Ukraine.',
+      description: 'Portfolio of Anastasiia Horbachova — Full Stack Developer based in Ludwigshafen am Rhein, Germany.',
       inLanguage: 'en-US',
     },
   ];

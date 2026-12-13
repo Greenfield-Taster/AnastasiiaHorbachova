@@ -26,14 +26,14 @@ export const PERSONAL_INFO = {
   TITLE: 'Full Stack Developer',
   EMAIL: 'horbachova.site@gmail.com',
   PHONE: '+380 68 181 37 76',
-  LOCATION: 'Kyiv, Ukraine',
+  LOCATION: 'Ludwigshafen am Rhein, Germany',
   YEARS_EXPERIENCE: 3,
-  RESUME_URL: '/Anastasiia_Horbachova_Full_Stack_Developer.pdf',
+  RESUME_URL: '/Anastasiia_Horbachova_FullStack.pdf',
 } as const;
 
 export const SITE_METADATA = {
   TITLE: 'Anastasiia Horbachova — Full Stack Developer',
-  DESCRIPTION: 'Portfolio of Anastasiia Horbachova — Full Stack Developer from Kyiv, Ukraine. React, TypeScript, Node.js, PostgreSQL.',
+  DESCRIPTION: 'Portfolio of Anastasiia Horbachova — Full Stack Developer based in Ludwigshafen am Rhein, Germany. React, TypeScript, Node.js, PostgreSQL.',
   KEYWORDS: [
     'Anastasiia Horbachova',
     'Full Stack Developer',
@@ -42,7 +42,8 @@ export const SITE_METADATA = {
     'Node.js',
     'Next.js',
     'Portfolio',
-    'Kyiv',
+    'Germany',
+    'Ludwigshafen',
   ],
 } as const;
 
